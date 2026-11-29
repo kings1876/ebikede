@@ -1,0 +1,6 @@
+
+## Blog report (created 2026-11-29, cadence: after each blog batch)
+- Metrics: URLs live (HTTP status), sitemap URL count, words per page, order cards, quote form present
+- Keywords: primary + supporting per post (planned targets; volume n/a unless from Search Console/Semrush)
+- Traffic: n/a (Search Console); Leads: n/a (quote enquiries)
+- Output: chat summary + HTML page in docs/blog-report-<date>.html
