@@ -20,3 +20,12 @@
 - e-bike-guenstig-kaufen/inline-1: Unsplash pu36txAwtq4 by Wesley Mc Lachlan (https://unsplash.com/photos/man-in-blue-t-shirt-riding-on-bicycle-pu36txAwtq4) — Unsplash License; "man in blue t-shirt riding on bicycle"
 
 - e-bike-guenstig-kaufen/inline-2: Unsplash dwKCeTPa7kI by Juan Pablo (https://unsplash.com/photos/people-cycling-on-a-path-with-palm-trees-and-buildings-dwKCeTPa7kI) — Unsplash License; "People cycling on a path with palm trees and buildings"
+
+
+## Guide images (29 Nov 2026)
+- e-bike-herren-kaufen/hero: Unsplash FqJRD4GtOPI by Lewis Purcell (https://unsplash.com/photos/cyclist-on-electric-bike-in-paris-FqJRD4GtOPI) — Unsplash License; "A person cycling an electric bike on a street in Paris"
+- e-bike-herren-kaufen/inline-1: Unsplash v9OKX_86j18 by Viktor Keri (https://unsplash.com/photos/man-in-black-jacket-riding-bicycle-on-road-during-daytime-v9OKX_86j18) — Unsplash License; "man in black jacket riding bicycle on road during daytime"
+- e-bike-herren-kaufen/inline-2: Unsplash s5HyGk9HMQ0 by Dennis Zhang (https://unsplash.com/photos/adult-cycling-on-green-bicycle-s5HyGk9HMQ0) — Unsplash License; "An adult cycling on a green bicycle along a paved path through a forest"
+- e-bike-pendler-kaufen/hero: Unsplash dXI0OEHUgm4 by Albert Stoynov (https://unsplash.com/photos/cyclist-on-a-bridge-with-traffic-dXI0OEHUgm4) — Unsplash License; "Cyclist on a bridge with traffic"
+- e-bike-pendler-kaufen/inline-1: Unsplash p2GQbjqBbjA by Yanni Roua (https://unsplash.com/photos/cyclist-riding-on-a-paved-path-at-sunset-p2GQbjqBbjA) — Unsplash License; "Cyclist riding on a paved path at sunset"
+- e-bike-pendler-kaufen/inline-2: Unsplash La1ZN1g-92g by Brad Rucker (https://unsplash.com/photos/person-riding-a-bicycle-on-a-city-street-La1ZN1g-92g) — Unsplash License; "Person riding a bicycle on a city street"
