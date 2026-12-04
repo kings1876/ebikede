@@ -28,6 +28,7 @@ import { ProductCard } from './ProductCard';
 import { PRODUCTS } from '../data/products.slim';
 import { calculateReviewStats } from '../data/reviews';
 import { buildProductInsight } from '../lib/productInsight';
+import { PRODUCT_EDITORIAL } from '../data/product-editorial';
 
 interface ProductDetailProps {
   product: Product;
@@ -86,6 +87,7 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
     return PRODUCTS.filter((p) => p.id !== product.id && p.category === product.category).slice(0, 3);
   }, [product]);
 
+  const editorial = PRODUCT_EDITORIAL[product.slug];
   const insight = useMemo(() => buildProductInsight(product, PRODUCTS, language), [product, language]);
 
   return (
@@ -464,6 +466,26 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
           </div>
         </div>
       </div>
+
+      {editorial && (
+        <section className="py-10 border-t border-slate-200" aria-labelledby="model-editorial">
+          <h2 id="model-editorial" className="text-xl md:text-2xl font-bold text-slate-900 mb-4">
+            {isEn ? `Our take on the ${pname}` : `Unsere Einschätzung zum ${pname}`}
+          </h2>
+          <dl className="space-y-4 text-sm text-slate-700 leading-relaxed max-w-3xl">
+            {([
+              [isEn ? 'Who it suits' : 'Für wen es passt', editorial.forWho],
+              [isEn ? 'What speaks for it' : 'Was dafür spricht', editorial.pros],
+              [isEn ? 'Good to know' : 'Gut zu wissen', editorial.know],
+            ] as [string, [string, string]][]).map(([label, txt]) => (
+              <div key={label}>
+                <dt className="font-bold text-slate-900">{label}</dt>
+                <dd>{txt[isEn ? 1 : 0]}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
 
       {insight && (
         <section className="py-10 border-t border-slate-200" aria-labelledby="model-insight">
