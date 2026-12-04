@@ -27,6 +27,7 @@ import { TrustpilotWidget } from './TrustpilotWidget';
 import { ProductCard } from './ProductCard';
 import { PRODUCTS } from '../data/products.slim';
 import { calculateReviewStats } from '../data/reviews';
+import { buildProductInsight } from '../lib/productInsight';
 
 interface ProductDetailProps {
   product: Product;
@@ -84,6 +85,8 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
   const relatedProducts = useMemo(() => {
     return PRODUCTS.filter((p) => p.id !== product.id && p.category === product.category).slice(0, 3);
   }, [product]);
+
+  const insight = useMemo(() => buildProductInsight(product, PRODUCTS, language), [product, language]);
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8">
@@ -461,6 +464,34 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
           </div>
         </div>
       </div>
+
+      {insight && (
+        <section className="py-10 border-t border-slate-200" aria-labelledby="model-insight">
+          <h2 id="model-insight" className="text-xl md:text-2xl font-bold text-slate-900 mb-4">
+            {insight.heading}
+          </h2>
+          <div className="space-y-3 text-sm text-slate-700 leading-relaxed max-w-3xl">
+            {insight.paragraphs.map((t, i) => (
+              <p key={i}>{t}</p>
+            ))}
+          </div>
+          {insight.alts.length > 0 && (
+            <>
+              <h3 className="text-sm font-bold uppercase tracking-wider text-slate-500 mt-6 mb-3">{insight.altsHeading}</h3>
+              <ul className="space-y-2 text-sm text-slate-700 max-w-3xl">
+                {insight.alts.map((a) => (
+                  <li key={a.slug}>
+                    <NavLink href={isEn ? `/en/e-bike/${a.slug}/` : `/e-bike/${a.slug}/`} className="font-semibold text-emerald-700 hover:underline">
+                      {a.name}
+                    </NavLink>{' '}
+                    {a.text}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+        </section>
+      )}
 
       {SHOW_REVIEWS && reviews.length > 0 && (
 
