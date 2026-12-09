@@ -4,3 +4,7 @@
 - Keywords: primary + supporting per post (planned targets; volume n/a unless from Search Console/Semrush)
 - Traffic: n/a (Search Console); Leads: n/a (quote enquiries)
 - Output: chat summary + HTML page in docs/blog-report-<date>.html
+
+## Run log
+- 2026-11-29: Herren + Pendler guides (docs/blog-report-2026-11-29.html)
+- 2026-12-09: Motor guide, DE+EN (docs/blog-report-2026-12-09.html)
