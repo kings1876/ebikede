@@ -170,7 +170,7 @@ export const COMMERCIAL_GUIDES_4: GuideArticle[] = [
       ['Can I pay for an e-bike in crypto?', 'Yes. When you pay in crypto we deduct 10% from the whole cart.'],
     ],
     quote: true,
-    related: [L.mens, L.step, L.trekkingCat, L.mtb, L.spedelec, L.trekking, L.mtbGuide, L.womensGuide, L.size, L.range, L.leasing, L.pay, L.all],
+    related: [{ de: '/ratgeber/e-bike-motor-mittelmotor-nabenmotor/', en: '/en/guides/e-bike-motor-mid-drive-vs-hub/', labelDe: 'E-Bike Motor: Mittelmotor oder Nabenmotor', labelEn: 'E-bike motor: mid-drive or hub' }, L.mens, L.step, L.trekkingCat, L.mtb, L.spedelec, L.trekking, L.mtbGuide, L.womensGuide, L.size, L.range, L.leasing, L.pay, L.all],
   },
   {
     id: 'e-bike-pendler-kaufen',

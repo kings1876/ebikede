@@ -29,3 +29,8 @@
 - e-bike-pendler-kaufen/hero: Unsplash dXI0OEHUgm4 by Albert Stoynov (https://unsplash.com/photos/cyclist-on-a-bridge-with-traffic-dXI0OEHUgm4) — Unsplash License; "Cyclist on a bridge with traffic"
 - e-bike-pendler-kaufen/inline-1: Unsplash p2GQbjqBbjA by Yanni Roua (https://unsplash.com/photos/cyclist-riding-on-a-paved-path-at-sunset-p2GQbjqBbjA) — Unsplash License; "Cyclist riding on a paved path at sunset"
 - e-bike-pendler-kaufen/inline-2: Unsplash La1ZN1g-92g by Brad Rucker (https://unsplash.com/photos/person-riding-a-bicycle-on-a-city-street-La1ZN1g-92g) — Unsplash License; "Person riding a bicycle on a city street"
+
+## Guide images (9 Dec 2026)
+- e-bike-motor-mittelmotor-nabenmotor/hero: Unsplash 51FJUdlM5H0 by Jack White (https://unsplash.com/photos/two-cyclists-ride-on-a-mountain-road-51FJUdlM5H0) — Unsplash License; "Two cyclists ride on a mountain road"
+- e-bike-motor-mittelmotor-nabenmotor/inline-1: Unsplash 46WZ_Uw8QDs by Sri Widayanto (https://unsplash.com/photos/a-close-up-of-a-bike-with-a-chain-on-it-46WZ_Uw8QDs) — Unsplash License; "A close-up of a bike with a chain on it"
+- e-bike-motor-mittelmotor-nabenmotor/inline-2: Unsplash d284XSho6gU by Bohdan Kadun (https://unsplash.com/photos/a-close-up-of-a-person-working-on-a-bike-d284XSho6gU) — Unsplash License; "A close-up of a person working on a bike"

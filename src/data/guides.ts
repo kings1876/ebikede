@@ -2,6 +2,7 @@ import { COMMERCIAL_GUIDES } from './guides-commercial';
 import { COMMERCIAL_GUIDES_2 } from './guides-commercial-2';
 import { COMMERCIAL_GUIDES_3 } from './guides-commercial-3';
 import { COMMERCIAL_GUIDES_4 } from './guides-commercial-4';
+import { COMMERCIAL_GUIDES_5 } from './guides-commercial-5';
 export interface GuideLink {
   de: string;
   en: string;
@@ -191,6 +192,7 @@ const BASE_GUIDES: GuideArticle[] = [
       { de: '/ratgeber/e-bike-guenstig-kaufen/', en: '/en/guides/buy-cheap-e-bike/', labelDe: 'E-Bike günstig kaufen', labelEn: 'Buy a cheap e-bike' },
       { de: '/ratgeber/e-bike-herren-kaufen/', en: '/en/guides/buy-mens-e-bike/', labelDe: 'E-Bike Herren kaufen', labelEn: "Buy a men's e-bike" },
       { de: '/ratgeber/e-bike-pendler-kaufen/', en: '/en/guides/buy-commuter-e-bike/', labelDe: 'E-Bike für Pendler kaufen', labelEn: 'Buy a commuter e-bike' },
+     { de: '/ratgeber/e-bike-motor-mittelmotor-nabenmotor/', en: '/en/guides/e-bike-motor-mid-drive-vs-hub/', labelDe: 'E-Bike Motor: Mittelmotor oder Nabenmotor', labelEn: 'E-bike motor: mid-drive or hub' },
     ],
   },
   {
@@ -499,7 +501,7 @@ const BASE_GUIDES: GuideArticle[] = [
         ],
       },
     ],
-    related: [L.longDist, L.trek, L.commuter, { de: '/ratgeber/e-faltrad-kaufen/', en: '/en/guides/buy-folding-e-bike/', labelDe: 'E-Faltrad kaufen', labelEn: 'Buy a folding e-bike' }, { de: '/ratgeber/e-bike-pendler-kaufen/', en: '/en/guides/buy-commuter-e-bike/', labelDe: 'E-Bike für Pendler kaufen', labelEn: 'Buy a commuter e-bike' }],
+    related: [L.longDist, L.trek, L.commuter, { de: '/ratgeber/e-faltrad-kaufen/', en: '/en/guides/buy-folding-e-bike/', labelDe: 'E-Faltrad kaufen', labelEn: 'Buy a folding e-bike' }, { de: '/ratgeber/e-bike-pendler-kaufen/', en: '/en/guides/buy-commuter-e-bike/', labelDe: 'E-Bike für Pendler kaufen', labelEn: 'Buy a commuter e-bike' }, { de: '/ratgeber/e-bike-motor-mittelmotor-nabenmotor/', en: '/en/guides/e-bike-motor-mid-drive-vs-hub/', labelDe: 'E-Bike Motor: Mittelmotor oder Nabenmotor', labelEn: 'E-bike motor: mid-drive or hub' }],
   },
   {
     id: 'typen',
@@ -571,7 +573,7 @@ const BASE_GUIDES: GuideArticle[] = [
         ],
       },
     ],
-    related: [L.trek, L.city, L.mtb, L.cargo, L.spedelec, L.gravel, L.road, L.folding, { de: '/ratgeber/e-lastenrad-kaufen/', en: '/en/guides/buy-electric-cargo-bike/', labelDe: 'E-Lastenrad kaufen', labelEn: 'Buy an e-cargo bike' }, { de: '/ratgeber/e-faltrad-kaufen/', en: '/en/guides/buy-folding-e-bike/', labelDe: 'E-Faltrad kaufen', labelEn: 'Buy a folding e-bike' }, { de: '/ratgeber/e-citybike-kaufen/', en: '/en/guides/buy-electric-city-bike/', labelDe: 'E-Citybike kaufen', labelEn: 'Buy an e-city bike' }, { de: '/ratgeber/e-bike-damen-kaufen/', en: '/en/guides/buy-womens-e-bike/', labelDe: 'E-Bike Damen kaufen', labelEn: "Buy a women's e-bike" }, { de: '/ratgeber/e-bike-guenstig-kaufen/', en: '/en/guides/buy-cheap-e-bike/', labelDe: 'E-Bike günstig kaufen', labelEn: 'Buy a cheap e-bike' }, { de: '/ratgeber/e-bike-herren-kaufen/', en: '/en/guides/buy-mens-e-bike/', labelDe: 'E-Bike Herren kaufen', labelEn: "Buy a men's e-bike" }, { de: '/ratgeber/e-bike-pendler-kaufen/', en: '/en/guides/buy-commuter-e-bike/', labelDe: 'E-Bike für Pendler kaufen', labelEn: 'Buy a commuter e-bike' }],
+    related: [L.trek, L.city, L.mtb, L.cargo, L.spedelec, L.gravel, L.road, L.folding, { de: '/ratgeber/e-lastenrad-kaufen/', en: '/en/guides/buy-electric-cargo-bike/', labelDe: 'E-Lastenrad kaufen', labelEn: 'Buy an e-cargo bike' }, { de: '/ratgeber/e-faltrad-kaufen/', en: '/en/guides/buy-folding-e-bike/', labelDe: 'E-Faltrad kaufen', labelEn: 'Buy a folding e-bike' }, { de: '/ratgeber/e-citybike-kaufen/', en: '/en/guides/buy-electric-city-bike/', labelDe: 'E-Citybike kaufen', labelEn: 'Buy an e-city bike' }, { de: '/ratgeber/e-bike-damen-kaufen/', en: '/en/guides/buy-womens-e-bike/', labelDe: 'E-Bike Damen kaufen', labelEn: "Buy a women's e-bike" }, { de: '/ratgeber/e-bike-guenstig-kaufen/', en: '/en/guides/buy-cheap-e-bike/', labelDe: 'E-Bike günstig kaufen', labelEn: 'Buy a cheap e-bike' }, { de: '/ratgeber/e-bike-herren-kaufen/', en: '/en/guides/buy-mens-e-bike/', labelDe: 'E-Bike Herren kaufen', labelEn: "Buy a men's e-bike" }, { de: '/ratgeber/e-bike-pendler-kaufen/', en: '/en/guides/buy-commuter-e-bike/', labelDe: 'E-Bike für Pendler kaufen', labelEn: 'Buy a commuter e-bike' }, { de: '/ratgeber/e-bike-motor-mittelmotor-nabenmotor/', en: '/en/guides/e-bike-motor-mid-drive-vs-hub/', labelDe: 'E-Bike Motor: Mittelmotor oder Nabenmotor', labelEn: 'E-bike motor: mid-drive or hub' }],
   },
   {
     id: 'versicherung',
@@ -783,8 +785,8 @@ const BASE_GUIDES: GuideArticle[] = [
         ],
       },
     ],
-    related: [L.parts, L.access, L.all],
+    related: [L.parts, L.access, L.all, { de: '/ratgeber/e-bike-motor-mittelmotor-nabenmotor/', en: '/en/guides/e-bike-motor-mid-drive-vs-hub/', labelDe: 'E-Bike Motor: Mittelmotor oder Nabenmotor', labelEn: 'E-bike motor: mid-drive or hub' }],
   },
 ];
 
-export const GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4];
+export const GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5];
