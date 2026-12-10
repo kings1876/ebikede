@@ -8,3 +8,4 @@
 ## Run log
 - 2026-11-29: Herren + Pendler guides (docs/blog-report-2026-11-29.html)
 - 2026-12-09: Motor guide, DE+EN (docs/blog-report-2026-12-09.html)
+- 2026-12-10: Online-buying guide, DE+EN (docs/blog-report-2026-12-10.html)

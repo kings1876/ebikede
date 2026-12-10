@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog report 10 Dec 2026</title>
+<style>
+:root{--bg:#f8fafc;--card:#fff;--tx:#0f172a;--mut:#64748b;--ln:#e2e8f0;--ac:#059669}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#111a2e;--tx:#e5e7eb;--mut:#94a3b8;--ln:#1f2a44;--ac:#34d399}}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,sans-serif}
+main{max-width:920px;margin:0 auto;padding:24px 16px}
+h1{font-size:1.5rem;margin:0 0 4px}h2{font-size:1.1rem;margin:28px 0 10px}
+.sub{color:var(--mut);margin:0 0 20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tile,.panel{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px}
+.tile b{display:block;font-size:1.6rem;font-variant-numeric:tabular-nums}.tile span{color:var(--mut);font-size:.85rem}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--ln);border-radius:12px;overflow:hidden;font-size:.9rem}
+th,td{padding:9px 10px;border-bottom:1px solid var(--ln);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600}
+.n{text-align:right;font-variant-numeric:tabular-nums}
+a{color:var(--ac);word-break:break-all}.scroll{overflow-x:auto}
+footer{color:var(--mut);font-size:.8rem;margin-top:24px}
+</style></head><body><main>
+<h1>Blog report: transactional guide on buying an e-bike online</h1>
+<p class="sub">Published 10 Dec 2026 · EBike Zu Verkaufen · 2 URLs (DE + EN)</p>
+
+<div class="panel"><b>What changed</b>
+<ul>
+<li>A purchase-intent guide went live in German and English: how to buy an e-bike online, with the four ordering steps, payment, delivery, withdrawal and warranty taken from the shop's own service pages. It was pushed live and sent to IndexNow (869 URLs, HTTP 200).</li>
+<li>It converts readers two ways: four order cards (€649 to €2,599) and a free-quote form, plus the 10% crypto saving shown (€64.90 on the €649 Zündapp Z802, €259.90 on the €2,599 Cube Touring Hybrid ONE 600). It has FAQPage schema, three optimized AVIF/WebP photos and 20 related links, and four existing guides now link to it. The sitemap grew from 867 to 869 URLs.</li>
+<li>Search performance is n/a: the pages are brand new. Indexing was requested for both URLs on 10 Dec. The sitemap resubmit could not be confirmed in Search Console (still shows 9 Dec), so Google will pick up the new URLs from the live sitemap and IndexNow.</li>
+</ul></div>
+
+<h2>Headline metrics</h2>
+<div class="tiles">
+<div class="tile"><b>2</b><span>URLs live (HTTP 200)</span></div>
+<div class="tile"><b>869</b><span>sitemap URLs (was 867)</span></div>
+<div class="tile"><b>~1,800 / ~1,950</b><span>words per page, DE / EN (full page text)</span></div>
+<div class="tile"><b>n/a</b><span>Traffic: Search Console</span></div>
+<div class="tile"><b>n/a</b><span>Leads: quote enquiries</span></div>
+</div>
+
+<h2>Posts, URLs and keywords</h2>
+<div class="scroll"><table>
+<tr><th>Post</th><th>Full URL</th><th>Primary keyword</th><th>Supporting keywords</th><th class="n">Volume</th></tr>
+<tr><td>E-Bike online kaufen: so bestellst du sicher (DE)</td><td><a href="https://ebike-zu-verkaufen.de/ratgeber/e-bike-online-kaufen/">https://ebike-zu-verkaufen.de/ratgeber/e-bike-online-kaufen/</a></td><td>e-bike online kaufen</td><td>e-bike online bestellen; e-bike kaufen worauf achten; e-bike bestellen; e-bike mit krypto bezahlen</td><td class="n">n/a</td></tr>
+<tr><td>Buy an E-Bike Online: How to Order Safely (EN)</td><td><a href="https://ebike-zu-verkaufen.de/en/guides/buy-e-bike-online/">https://ebike-zu-verkaufen.de/en/guides/buy-e-bike-online/</a></td><td>buy e-bike online germany</td><td>order e-bike online; e-bike delivery germany; buy e-bike with crypto</td><td class="n">n/a</td></tr>
+</table></div>
+
+<h2>Conversion setup per page</h2>
+<div class="scroll"><table>
+<tr><th>Page group</th><th>Order cards</th><th>Quote form</th><th>Crypto saving shown</th></tr>
+<tr><td>Online-buying guide (DE+EN)</td><td>Zündapp Z802 €649 · Cube Editor Hybrid Pro 360 FE €1,999 · Cube Reaction Hybrid Performance 720 €2,499 · Cube Touring Hybrid ONE 600 €2,599</td><td>Yes</td><td>€64.90 on the Z802, €259.90 on the Touring ONE 600</td></tr>
+</table></div>
+
+<h2>Checks run before and after publishing</h2>
+<div class="scroll"><table>
+<tr><th>Check</th><th>Result</th></tr>
+<tr><td>TypeScript and production build</td><td>Passed</td></tr>
+<tr><td>Internal links on both pages</td><td>65 (DE) and 66 (EN) unique targets checked on the local build, none broken</td></tr>
+<tr><td>Title / description length</td><td>DE title 65, EN 62 characters; descriptions 143 (DE) and 136 (EN) characters</td></tr>
+<tr><td>Canonical, hreflang (de-DE, en, x-default), one H1</td><td>Present on both pages</td></tr>
+<tr><td>Structured data</td><td>Article, BreadcrumbList, Organization, FAQPage</td></tr>
+<tr><td>Images</td><td>3 photos in AVIF and WebP at two sizes (hero AVIF 90 KB), alt text on every image, width and height set, plus a 1200x630 social image; all 16 image URLs returned 200</td></tr>
+<tr><td>Sitemap and IndexNow</td><td>Both URLs in the live sitemap.xml (869); IndexNow HTTP 200; indexing requested for DE and EN (Search Console confirmed); sitemap resubmit not confirmed</td></tr>
+</table></div>
+
+<h2>Next steps</h2>
+<div class="panel">Read clicks, impressions and quote enquiries per page after about 2 to 4 weeks. Still open from earlier: indexing requests for the remaining duplicate-canonical pages (list in memory), and removing the stray failing sitemap entry in Search Console.</div>
+
+<footer>Keyword volumes, traffic and leads are n/a: no Search Console or enquiry data exists yet for these pages. Keywords are planned targets, not measured rankings. A "SEO score of 100%" is not a measurable metric: the checks above are what was verified. Commit a2bb607.</footer>
+</main></body></html>
