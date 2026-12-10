@@ -34,3 +34,8 @@
 - e-bike-motor-mittelmotor-nabenmotor/hero: Unsplash 51FJUdlM5H0 by Jack White (https://unsplash.com/photos/two-cyclists-ride-on-a-mountain-road-51FJUdlM5H0) — Unsplash License; "Two cyclists ride on a mountain road"
 - e-bike-motor-mittelmotor-nabenmotor/inline-1: Unsplash 46WZ_Uw8QDs by Sri Widayanto (https://unsplash.com/photos/a-close-up-of-a-bike-with-a-chain-on-it-46WZ_Uw8QDs) — Unsplash License; "A close-up of a bike with a chain on it"
 - e-bike-motor-mittelmotor-nabenmotor/inline-2: Unsplash d284XSho6gU by Bohdan Kadun (https://unsplash.com/photos/a-close-up-of-a-person-working-on-a-bike-d284XSho6gU) — Unsplash License; "A close-up of a person working on a bike"
+
+## Guide images (10 Dec 2026)
+- e-bike-online-kaufen/hero: Unsplash hCsTnaU1X_4 by Owen Wei (https://unsplash.com/photos/man-riding-bicycle-on-red-path-with-city-buildings-hCsTnaU1X_4) — Unsplash License; "man riding bicycle on red path with city buildings"
+- e-bike-online-kaufen/inline-1: Unsplash xcgh5_-QIXc by Brooke Cagle (https://unsplash.com/photos/woman-using-laptop-while-sitting-on-chair-xcgh5_-QIXc) — Unsplash License; "woman using laptop while sitting on chair"
+- e-bike-online-kaufen/inline-2: Unsplash Jn2-5hAB-PE by Vitaly Gariev (https://unsplash.com/photos/smiling-man-looking-into-an-open-cardboard-box-Jn2-5hAB-PE) — Unsplash License; "smiling man looking into an open cardboard box"

@@ -540,6 +540,6 @@ export const COMMERCIAL_GUIDES: GuideArticle[] = [
       ['Can I get a quote before I order?', 'Yes. Request a free, no-obligation quote below and we reply by email.'],
     ],
     quote: true,
-    related: [L.pay, L.u3000, L.ship, L.spedelec, L.all],
+    related: [{ de: '/ratgeber/e-bike-online-kaufen/', en: '/en/guides/buy-e-bike-online/', labelDe: 'E-Bike online kaufen', labelEn: 'Buy an e-bike online' }, L.pay, L.u3000, L.ship, L.spedelec, L.all],
   },
 ];
