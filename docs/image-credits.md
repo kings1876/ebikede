@@ -39,3 +39,11 @@
 - e-bike-online-kaufen/hero: Unsplash hCsTnaU1X_4 by Owen Wei (https://unsplash.com/photos/man-riding-bicycle-on-red-path-with-city-buildings-hCsTnaU1X_4) — Unsplash License; "man riding bicycle on red path with city buildings"
 - e-bike-online-kaufen/inline-1: Unsplash xcgh5_-QIXc by Brooke Cagle (https://unsplash.com/photos/woman-using-laptop-while-sitting-on-chair-xcgh5_-QIXc) — Unsplash License; "woman using laptop while sitting on chair"
 - e-bike-online-kaufen/inline-2: Unsplash Jn2-5hAB-PE by Vitaly Gariev (https://unsplash.com/photos/smiling-man-looking-into-an-open-cardboard-box-Jn2-5hAB-PE) — Unsplash License; "smiling man looking into an open cardboard box"
+
+## Guide images (13 Dec 2026)
+- e-bike-angebot-anfordern/hero: Unsplash e4tjd_Og2tE by KINGBULL Bikes (https://unsplash.com/photos/two-people-riding-electric-bikes-down-a-street-e4tjd_Og2tE) — Unsplash License; "two people riding electric bikes down a street"
+- e-bike-angebot-anfordern/inline-1: Unsplash aafOjsh-9jU by Etienne Boulanger (https://unsplash.com/photos/person-seated-at-the-table-using-laptop-aafOjsh-9jU) — Unsplash License; "person seated at the table using laptop aafOjsh"
+- e-bike-angebot-anfordern/inline-2: Unsplash DeEIB3iutso by Linda Pomerantz Zhang (https://unsplash.com/photos/a-man-and-a-woman-standing-next-to-a-bike-DeEIB3iutso) — Unsplash License; "a man and a woman standing next to a bike"
+- beste-e-bike-marken/hero: Unsplash 7v2mao7E9U0 by pony (https://unsplash.com/photos/adults-riding-electric-bicycle-in-square-7v2mao7E9U0) — Unsplash License; "adults riding electric bicycle in square"
+- beste-e-bike-marken/inline-1: Unsplash k_76BsRGSWM by Tim Foster (https://unsplash.com/photos/man-in-black-jacket-riding-black-mountain-bike-on-brown-dirt-road-between-green-trees-during-k_76BsRGSWM) — Unsplash License; "man in black jacket riding black mountain bike on brown dirt road between green trees during"
+- beste-e-bike-marken/inline-2: Unsplash 9D18SHig-LA by Hiboy (https://unsplash.com/photos/woman-riding-an-electric-bicycle-on-a-city-street-9D18SHig-LA) — Unsplash License; "woman riding an electric bicycle on a city street 9D18SHig"

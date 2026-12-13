@@ -187,6 +187,6 @@ export const COMMERCIAL_GUIDES_5: GuideArticle[] = [
       ['Can I pay for an e-bike in crypto?', 'Yes. When you pay in crypto we deduct 10% from the whole cart.'],
     ],
     quote: true,
-    related: [L.bosch, L.yamaha, L.shimano, L.bafang, L.fazua, L.trekkingCat, L.city, L.mtb, L.spedelec, L.u2000, L.range, L.buying, L.types, L.care, L.law, L.size, L.pay, L.all],
+    related: [{ de: '/ratgeber/beste-e-bike-marken/', en: '/en/guides/best-e-bike-brands/', labelDe: 'Beste E-Bike Marken im Vergleich', labelEn: 'Best e-bike brands compared' }, L.bosch, L.yamaha, L.shimano, L.bafang, L.fazua, L.trekkingCat, L.city, L.mtb, L.spedelec, L.u2000, L.range, L.buying, L.types, L.care, L.law, L.size, L.pay, L.all],
   },
 ];

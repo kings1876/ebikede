@@ -302,6 +302,6 @@ export const COMMERCIAL_GUIDES_3: GuideArticle[] = [
       ['Can I pay for an e-bike in crypto?', 'Yes. When you pay in crypto we deduct 10% from the whole cart.'],
     ],
     quote: true,
-    related: [{ de: '/ratgeber/e-bike-online-kaufen/', en: '/en/guides/buy-e-bike-online/', labelDe: 'E-Bike online kaufen', labelEn: 'Buy an e-bike online' }, L.u1000, L.u1500, L.u2000, L.under3000, L.mtb, L.commuter, L.size, L.care, L.pay, L.all],
+    related: [{ de: '/ratgeber/beste-e-bike-marken/', en: '/en/guides/best-e-bike-brands/', labelDe: 'Beste E-Bike Marken im Vergleich', labelEn: 'Best e-bike brands compared' }, { de: '/ratgeber/e-bike-angebot-anfordern/', en: '/en/guides/request-e-bike-quote/', labelDe: 'E-Bike Angebot anfordern', labelEn: 'Request an e-bike quote' }, { de: '/ratgeber/e-bike-online-kaufen/', en: '/en/guides/buy-e-bike-online/', labelDe: 'E-Bike online kaufen', labelEn: 'Buy an e-bike online' }, L.u1000, L.u1500, L.u2000, L.under3000, L.mtb, L.commuter, L.size, L.care, L.pay, L.all],
   },
 ];

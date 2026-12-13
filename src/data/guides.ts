@@ -4,6 +4,7 @@ import { COMMERCIAL_GUIDES_3 } from './guides-commercial-3';
 import { COMMERCIAL_GUIDES_4 } from './guides-commercial-4';
 import { COMMERCIAL_GUIDES_5 } from './guides-commercial-5';
 import { COMMERCIAL_GUIDES_6 } from './guides-commercial-6';
+import { COMMERCIAL_GUIDES_7 } from './guides-commercial-7';
 export interface GuideLink {
   de: string;
   en: string;
@@ -175,6 +176,8 @@ const BASE_GUIDES: GuideArticle[] = [
       },
     ],
     related: [
+      { de: '/ratgeber/beste-e-bike-marken/', en: '/en/guides/best-e-bike-brands/', labelDe: 'Beste E-Bike Marken im Vergleich', labelEn: 'Best e-bike brands compared' },
+      { de: '/ratgeber/e-bike-angebot-anfordern/', en: '/en/guides/request-e-bike-quote/', labelDe: 'E-Bike Angebot anfordern', labelEn: 'Request an e-bike quote' },
       L.trek,
       L.city,
       L.mtb,
@@ -424,7 +427,7 @@ const BASE_GUIDES: GuideArticle[] = [
         ],
       },
     ],
-    related: [{ de: '/ratgeber/e-bike-online-kaufen/', en: '/en/guides/buy-e-bike-online/', labelDe: 'E-Bike online kaufen', labelEn: 'Buy an e-bike online' }, L.pay, L.withdraw, { de: '/ratgeber/e-bike-mit-krypto-kaufen/', en: '/en/guides/buy-e-bike-with-crypto/', labelDe: 'E-Bike mit Krypto kaufen', labelEn: 'Buy an e-bike with crypto' }, L.all],
+    related: [{ de: '/ratgeber/e-bike-angebot-anfordern/', en: '/en/guides/request-e-bike-quote/', labelDe: 'E-Bike Angebot anfordern', labelEn: 'Request an e-bike quote' }, { de: '/ratgeber/e-bike-online-kaufen/', en: '/en/guides/buy-e-bike-online/', labelDe: 'E-Bike online kaufen', labelEn: 'Buy an e-bike online' }, L.pay, L.withdraw, { de: '/ratgeber/e-bike-mit-krypto-kaufen/', en: '/en/guides/buy-e-bike-with-crypto/', labelDe: 'E-Bike mit Krypto kaufen', labelEn: 'Buy an e-bike with crypto' }, L.all],
   },
   {
     id: 'akku-reichweite',
@@ -791,4 +794,4 @@ const BASE_GUIDES: GuideArticle[] = [
   },
 ];
 
-export const GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6];
+export const GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6, ...COMMERCIAL_GUIDES_7];

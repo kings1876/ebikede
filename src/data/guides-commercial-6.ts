@@ -176,6 +176,6 @@ export const COMMERCIAL_GUIDES_6: GuideArticle[] = [
       ['How do I find the right frame size?', 'Use the frame size calculator in the size guide. You see the available sizes on every product page. If you are unsure, request a free, no-obligation quote.'],
     ],
     quote: true,
-    related: [L.all, L.u2000, L.u3000, L.city, L.trekkingCat, L.mtb, L.size, L.ship, L.pay, L.returns, L.warranty, L.about, L.contact, L.buying, L.payGuide, L.crypto, L.cheapGuide, L.leasing, L.motor, L.care],
+    related: [{ de: '/ratgeber/e-bike-angebot-anfordern/', en: '/en/guides/request-e-bike-quote/', labelDe: 'E-Bike Angebot anfordern', labelEn: 'Request an e-bike quote' }, { de: '/ratgeber/beste-e-bike-marken/', en: '/en/guides/best-e-bike-brands/', labelDe: 'Beste E-Bike Marken im Vergleich', labelEn: 'Best e-bike brands compared' }, L.all, L.u2000, L.u3000, L.city, L.trekkingCat, L.mtb, L.size, L.ship, L.pay, L.returns, L.warranty, L.about, L.contact, L.buying, L.payGuide, L.crypto, L.cheapGuide, L.leasing, L.motor, L.care],
   },
 ];
