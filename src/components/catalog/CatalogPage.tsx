@@ -5,6 +5,7 @@ import { PRODUCTS } from '../../data/products.slim';
 import { COMBO_ROUTES } from '../../data/landing-combos';
 import { brandSeoDe } from '../../data/seo-apply';
 import { brandSlug } from '../../lib/brand';
+import { guidesForPage } from '../../data/page-guides';
 import { PAGE_SIZE, productsForPage } from '../../lib/catalog';
 import { StaticProductCard } from './StaticProductCard';
 import { CatalogIsland } from './CatalogIsland';
@@ -53,6 +54,7 @@ export function CatalogPage({ path, lang }: { path: string; lang: 'de' | 'en' })
   else if (fc?.gender && !fc.brand) relatedPages = relatedPages.filter((r) => r.filterCriteria?.gender === fc.gender && r.filterCriteria?.brand);
   else relatedPages = [];
   relatedPages = relatedPages.slice(0, 12);
+  const guides = guidesForPage(activeRoute?.id, fc, Boolean(activeBrand));
 
   return (
     <div id="cat-root" className="max-w-7xl mx-auto px-4 py-8">
@@ -127,6 +129,23 @@ export function CatalogPage({ path, lang }: { path: string; lang: 'de' | 'en' })
         </div>
       </div>
       {list.length > 0 && <CatalogSummary list={list} isEn={isEn} />}
+      {guides.length > 0 && (
+        <nav aria-label={isEn ? 'Guides for this selection' : 'Ratgeber zu dieser Auswahl'} className="mt-8 max-w-4xl">
+          <h2 className="text-base font-bold text-slate-900 mb-2">{isEn ? 'Guides for this selection' : 'Ratgeber zu dieser Auswahl'}</h2>
+          <ul className="flex flex-wrap gap-2">
+            {guides.map((g) => (
+              <li key={g.slugDe}>
+                <a
+                  href={isEn ? `/en/guides/${g.slugEn}/` : `/ratgeber/${g.slugDe}/`}
+                  className="inline-block px-3 py-1.5 rounded-full border border-slate-200 bg-white text-xs font-semibold text-slate-700 hover:border-emerald-500 hover:text-emerald-700"
+                >
+                  {isEn ? g.titleEn : g.titleDe}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
       <CatalogActions />
     </div>
   );

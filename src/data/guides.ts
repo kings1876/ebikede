@@ -586,7 +586,7 @@ const BASE_GUIDES: GuideArticle[] = [
     slugEn: 'insurance',
     categoryDe: 'Versicherung',
     categoryEn: 'Insurance',
-    titleDe: 'E-Bike Versicherung: Hausrat oder Spezialpolice?',
+    titleDe: 'E-Bike Versicherung: Wann sie sich lohnt',
     titleEn: 'E-Bike Insurance in Germany: Home Contents or Specialist Policy?',
     summaryDe: 'Was die Hausratversicherung bei einem E-Bike abdeckt, wann sich eine Fahrrad- oder E-Bike-Versicherung lohnt und worauf du bei den Bedingungen achten solltest.',
     summaryEn: 'What home contents insurance covers for an e-bike, when a bicycle or e-bike policy is worthwhile, and what to look for in the terms.',
