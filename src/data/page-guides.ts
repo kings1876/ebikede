@@ -25,7 +25,7 @@ const BY_CATEGORY: Record<string, string[]> = {
 const BY_GENDER: Record<string, string> = { damen: 'e-bike-damen-kaufen', herren: 'e-bike-herren-kaufen' };
 const BY_ID: Record<string, string[]> = {
   pendler: ['e-bike-pendler-kaufen'],
-  tiefeinsteiger: ['e-bike-damen-kaufen'],
+  tiefeinsteiger: ['e-bike-senioren', 'e-bike-damen-kaufen'],
   'unter-1000-euro': ['e-bike-guenstig-kaufen'],
   'unter-1500-euro': ['e-bike-guenstig-kaufen'],
   'unter-2000-euro': ['e-bike-guenstig-kaufen'],

@@ -47,3 +47,11 @@
 - beste-e-bike-marken/hero: Unsplash 7v2mao7E9U0 by pony (https://unsplash.com/photos/adults-riding-electric-bicycle-in-square-7v2mao7E9U0) — Unsplash License; "adults riding electric bicycle in square"
 - beste-e-bike-marken/inline-1: Unsplash k_76BsRGSWM by Tim Foster (https://unsplash.com/photos/man-in-black-jacket-riding-black-mountain-bike-on-brown-dirt-road-between-green-trees-during-k_76BsRGSWM) — Unsplash License; "man in black jacket riding black mountain bike on brown dirt road between green trees during"
 - beste-e-bike-marken/inline-2: Unsplash 9D18SHig-LA by Hiboy (https://unsplash.com/photos/woman-riding-an-electric-bicycle-on-a-city-street-9D18SHig-LA) — Unsplash License; "woman riding an electric bicycle on a city street 9D18SHig"
+
+## Guide images (15 Dec 2026)
+- e-bike-lieferung-versand/hero: Unsplash fxpyyCx-81U by Mika Baumeister (https://unsplash.com/photos/bicycle-parked-beside-gate-fxpyyCx-81U) — Unsplash License; "bicycle parked beside gate fxpyyCx"
+- e-bike-lieferung-versand/inline-1: Unsplash 9E4v8aL9AMk by Nik (https://unsplash.com/photos/a-person-with-a-box-on-the-lap-9E4v8aL9AMk) — Unsplash License; "a person with a box on the lap"
+- e-bike-lieferung-versand/inline-2: Unsplash lbm7UEf2lxs by Shane Rounce (https://unsplash.com/photos/black-and-brown-bicycle-beside-blue-plastic-box-lbm7UEf2lxs) — Unsplash License; "black and brown bicycle beside blue plastic box"
+- e-bike-senioren/hero: Unsplash 6w3TxGx-N4Q by Bernd 📷 Dittrich (https://unsplash.com/photos/elderly-couple-cycling-on-light-blue-bikes-outdoors-6w3TxGx-N4Q) — Unsplash License; "elderly couple cycling on light blue bikes outdoors 6w3TxGx"
+- e-bike-senioren/inline-1: Unsplash Vm-vlevPvfI by KINGBULL Bikes (https://unsplash.com/photos/couple-riding-electric-bikes-on-a-paved-path-Vm-vlevPvfI) — Unsplash License; "couple riding electric bikes on a paved path Vm"
+- e-bike-senioren/inline-2: Unsplash 3yFWvi9NN8M by Zhen Yao (https://unsplash.com/photos/person-rides-a-bicycle-along-a-sunny-waterfront-path-3yFWvi9NN8M) — Unsplash License; "person rides a bicycle along a sunny waterfront path"

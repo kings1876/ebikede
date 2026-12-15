@@ -5,6 +5,7 @@ import { COMMERCIAL_GUIDES_4 } from './guides-commercial-4';
 import { COMMERCIAL_GUIDES_5 } from './guides-commercial-5';
 import { COMMERCIAL_GUIDES_6 } from './guides-commercial-6';
 import { COMMERCIAL_GUIDES_7 } from './guides-commercial-7';
+import { COMMERCIAL_GUIDES_8 } from './guides-commercial-8';
 export interface GuideLink {
   de: string;
   en: string;
@@ -794,4 +795,25 @@ const BASE_GUIDES: GuideArticle[] = [
   },
 ];
 
-export const GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6, ...COMMERCIAL_GUIDES_7];
+const ALL_GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6, ...COMMERCIAL_GUIDES_7, ...COMMERCIAL_GUIDES_8];
+
+// Older guides link to the newest ones from the start of their related list, so the new pages get internal links from established ones.
+const DELIVERY: GuideLink = { de: '/ratgeber/e-bike-lieferung-versand/', en: '/en/guides/e-bike-delivery/', labelDe: 'E-Bike Lieferung & Versand', labelEn: 'E-bike delivery & shipping' };
+const SENIORS: GuideLink = { de: '/ratgeber/e-bike-senioren/', en: '/en/guides/e-bike-for-seniors/', labelDe: 'E-Bike für Senioren', labelEn: 'E-bike for seniors' };
+const INBOUND: Record<string, GuideLink[]> = {
+  'e-bike-online-kaufen': [DELIVERY],
+  'e-bike-angebot-anfordern': [DELIVERY],
+  'e-bike-zahlung': [DELIVERY],
+  'e-bike-kaufberatung': [DELIVERY, SENIORS],
+  'e-bike-damen-kaufen': [SENIORS],
+  'e-citybike-kaufen': [SENIORS],
+  'e-bike-pflege-wartung': [DELIVERY],
+  'e-bike-akku-reichweite': [SENIORS],
+  'e-bike-guenstig-kaufen': [DELIVERY],
+  'beste-e-bike-marken': [SENIORS],
+};
+
+export const GUIDES: GuideArticle[] = ALL_GUIDES.map((g) => {
+  const extra = (INBOUND[g.slugDe] ?? []).filter((l) => !g.related.some((r) => r.de === l.de));
+  return extra.length ? { ...g, related: [...extra, ...g.related] } : g;
+});
