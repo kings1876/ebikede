@@ -10,3 +10,4 @@
 - 2026-12-09: Motor guide, DE+EN (docs/blog-report-2026-12-09.html)
 - 2026-12-10: Online-buying guide, DE+EN (docs/blog-report-2026-12-10.html)
 - 2026-12-13: Quote-request (transactional) + brand-comparison (commercial) guides, DE+EN (docs/blog-report-2026-12-13.html)
+- 2026-12-15: Delivery & shipping (transactional) + e-bikes for seniors (commercial) guides, DE+EN (docs/blog-report-2026-12-15.html)
