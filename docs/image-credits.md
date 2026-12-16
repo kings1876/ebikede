@@ -55,3 +55,11 @@
 - e-bike-senioren/hero: Unsplash 6w3TxGx-N4Q by Bernd 📷 Dittrich (https://unsplash.com/photos/elderly-couple-cycling-on-light-blue-bikes-outdoors-6w3TxGx-N4Q) — Unsplash License; "elderly couple cycling on light blue bikes outdoors 6w3TxGx"
 - e-bike-senioren/inline-1: Unsplash Vm-vlevPvfI by KINGBULL Bikes (https://unsplash.com/photos/couple-riding-electric-bikes-on-a-paved-path-Vm-vlevPvfI) — Unsplash License; "couple riding electric bikes on a paved path Vm"
 - e-bike-senioren/inline-2: Unsplash 3yFWvi9NN8M by Zhen Yao (https://unsplash.com/photos/person-rides-a-bicycle-along-a-sunny-waterfront-path-3yFWvi9NN8M) — Unsplash License; "person rides a bicycle along a sunny waterfront path"
+
+## Guide images (16 Dec 2026)
+- e-bike-riemenantrieb/hero: Unsplash O-wN5LK8Q3k by Dana Marin (Amsterdamian) (https://unsplash.com/photos/people-walking-on-sidewalk-with-bicycle-parked-on-sidewalk-during-daytime-O-wN5LK8Q3k) — Unsplash License; "people walking on sidewalk with bicycle parked on sidewalk during daytime O"
+- e-bike-riemenantrieb/inline-1: Unsplash qb7cmzMdt90 by Ilsu Fan (https://unsplash.com/photos/a-person-riding-a-bicycle-on-a-wet-street-qb7cmzMdt90) — Unsplash License; "a person riding a bicycle on a wet street"
+- e-bike-riemenantrieb/inline-2: Unsplash va6zbfFn0OU by Honbike (https://unsplash.com/photos/a-person-walking-with-a-bicycle-va6zbfFn0OU) — Unsplash License; "a person walking with a bicycle"
+- e-bike-rueckgabe-widerruf/hero: Unsplash Kd27X69pYyo by Vitaly Gariev (https://unsplash.com/photos/couple-signing-for-a-package-delivery-at-the-door-Kd27X69pYyo) — Unsplash License; "couple signing for a package delivery at the door"
+- e-bike-rueckgabe-widerruf/inline-1: Unsplash isA8_lAgDjE by Mediamodifier (https://unsplash.com/photos/brown-cardboard-box-on-white-table-isA8_lAgDjE) — Unsplash License; "brown cardboard box on white table"
+- e-bike-rueckgabe-widerruf/inline-2: Unsplash ZP6EQ5NL66E by Leoguar Electric Bikes (https://unsplash.com/photos/a-man-riding-a-bike-while-talking-on-a-cell-phone-ZP6EQ5NL66E) — Unsplash License; "a man riding a bike while talking on a cell phone"

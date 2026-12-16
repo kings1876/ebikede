@@ -18,8 +18,8 @@ const BY_CATEGORY: Record<string, string[]> = {
   'e-mountainbikes': ['e-mountainbike-kaufen'],
   'e-mountainbikes-fully': ['e-mountainbike-kaufen'],
   'e-mountainbikes-hardtail': ['e-mountainbike-kaufen'],
-  's-pedelecs': ['s-pedelec-kaufen', 'e-bike-recht'],
-  'e-faltraeder': ['e-faltrad-kaufen'],
+  's-pedelecs': ['s-pedelec-kaufen', 'e-bike-riemenantrieb', 'e-bike-recht'],
+  'e-faltraeder': ['e-faltrad-kaufen', 'e-bike-riemenantrieb'],
   'e-lastenraeder': ['e-lastenrad-kaufen'],
 };
 const BY_GENDER: Record<string, string> = { damen: 'e-bike-damen-kaufen', herren: 'e-bike-herren-kaufen' };
