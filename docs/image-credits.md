@@ -63,3 +63,11 @@
 - e-bike-rueckgabe-widerruf/hero: Unsplash Kd27X69pYyo by Vitaly Gariev (https://unsplash.com/photos/couple-signing-for-a-package-delivery-at-the-door-Kd27X69pYyo) — Unsplash License; "couple signing for a package delivery at the door"
 - e-bike-rueckgabe-widerruf/inline-1: Unsplash isA8_lAgDjE by Mediamodifier (https://unsplash.com/photos/brown-cardboard-box-on-white-table-isA8_lAgDjE) — Unsplash License; "brown cardboard box on white table"
 - e-bike-rueckgabe-widerruf/inline-2: Unsplash ZP6EQ5NL66E by Leoguar Electric Bikes (https://unsplash.com/photos/a-man-riding-a-bike-while-talking-on-a-cell-phone-ZP6EQ5NL66E) — Unsplash License; "a man riding a bike while talking on a cell phone"
+
+## Guide images (17 Dec 2026)
+- e-gravelbike-e-rennrad/hero: Unsplash ykVlFRMC008 by chris robert (https://unsplash.com/photos/cyclist-riding-on-a-muddy-gravel-road-ykVlFRMC008) — Unsplash License; "cyclist riding on a muddy gravel road"
+- e-gravelbike-e-rennrad/inline-1: Unsplash k8IRify_QUI by Oleg Kukharuk (https://unsplash.com/photos/a-man-riding-a-bike-down-a-curvy-road-k8IRify_QUI) — Unsplash License; "a man riding a bike down a curvy road"
+- e-gravelbike-e-rennrad/inline-2: Unsplash 9-QGHrFhP4E by Patrick Hendry (https://unsplash.com/photos/bikepacker-rides-on-a-foggy-gravel-road-through-evergreen-forest-9-QGHrFhP4E) — Unsplash License; "bikepacker rides on a foggy gravel road through evergreen forest 9"
+- e-bike-garantie-mangel/hero: Unsplash oMpzHtd5qB0 by Anton Savinov (https://unsplash.com/photos/a-man-working-on-a-bike-in-a-bike-shop-oMpzHtd5qB0) — Unsplash License; "a man working on a bike in a bike shop"
+- e-bike-garantie-mangel/inline-1: Unsplash d284XSho6gU by Bohdan Kadun (https://unsplash.com/photos/a-close-up-of-a-person-working-on-a-bike-d284XSho6gU) — Unsplash License; "a close up of a person working on a bike"
+- e-bike-garantie-mangel/inline-2: Unsplash mTslIt14OUo by Giorgio Tomassetti (https://unsplash.com/photos/person-typing-on-a-laptop-computer-screen-mTslIt14OUo) — Unsplash License; "person typing on a laptop computer screen"

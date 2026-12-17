@@ -21,6 +21,8 @@ const BY_CATEGORY: Record<string, string[]> = {
   's-pedelecs': ['s-pedelec-kaufen', 'e-bike-riemenantrieb', 'e-bike-recht'],
   'e-faltraeder': ['e-faltrad-kaufen', 'e-bike-riemenantrieb'],
   'e-lastenraeder': ['e-lastenrad-kaufen'],
+  'e-gravelbikes': ['e-gravelbike-e-rennrad', 'e-bike-akku-reichweite'],
+  'e-rennraeder': ['e-gravelbike-e-rennrad', 'e-bike-akku-reichweite'],
 };
 const BY_GENDER: Record<string, string> = { damen: 'e-bike-damen-kaufen', herren: 'e-bike-herren-kaufen' };
 const BY_ID: Record<string, string[]> = {
