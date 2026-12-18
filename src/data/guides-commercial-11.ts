@@ -13,7 +13,7 @@ const L: Record<string, GuideLink> = {
   u3000: { de: '/e-bikes/unter-3000-euro/', en: '/en/e-bikes/under-3000-euro/', labelDe: 'E-Bikes unter 3.000 €', labelEn: 'E-bikes under €3,000' },
   trekkingCat: { de: '/e-bikes/e-trekkingbikes/', en: '/en/e-bikes/electric-trekking-bikes/', labelDe: 'E-Trekkingbikes', labelEn: 'Electric trekking bikes' },
   city: { de: '/e-bikes/e-citybikes/', en: '/en/e-bikes/electric-city-bikes/', labelDe: 'E-Citybikes', labelEn: 'Electric city bikes' },
-  hardtail: { de: '/e-bikes/e-mountainbikes-hardtail/', en: '/en/e-bikes/electric-mountain-bikes-hardtail/', labelDe: 'E-Mountainbikes Hardtail', labelEn: 'Hardtail e-mountain bikes' },
+  hardtail: { de: '/e-bikes/e-mountainbikes/hardtail/', en: '/en/e-bikes/electric-mountain-bikes/hardtail/', labelDe: 'E-Mountainbikes Hardtail', labelEn: 'Hardtail e-mountain bikes' },
   road: { de: '/e-bikes/e-rennraeder/', en: '/en/e-bikes/electric-road-bikes/', labelDe: 'E-Rennräder', labelEn: 'Electric road bikes' },
   bosch: { de: '/e-bikes/antrieb/bosch/', en: '/en/e-bikes/motor/bosch/', labelDe: 'E-Bikes mit Bosch-Motor', labelEn: 'E-bikes with Bosch motor' },
   size: { de: '/groessenberatung/', en: '/en/size-guide/', labelDe: 'Rahmengrößen-Rechner', labelEn: 'Frame size calculator' },
@@ -243,7 +243,7 @@ export const COMMERCIAL_GUIDES_11: GuideArticle[] = [
       {
         heading: 'Die 13 Cube Reaction Hardtails in XXL',
         content: [
-          'Das Cube Reaction Hybrid ist ein [Hardtail-E-Mountainbike](/e-bikes/e-mountainbikes-hardtail/) mit Bosch-Motor in der Größe XXL (29 Zoll). Los geht es mit dem Reaction Hybrid Performance 720 für 2.499 €, dazu kommen Varianten bis zum Reaction Hybrid SLT 800 für 4.799 €. Die Modelle mit 720 Wh kosten zwischen 2.499 € und 2.999 €, die mit 800 Wh zwischen 3.199 € und 4.799 €.',
+          'Das Cube Reaction Hybrid ist ein [Hardtail-E-Mountainbike](/e-bikes/e-mountainbikes/hardtail/) mit Bosch-Motor in der Größe XXL (29 Zoll). Los geht es mit dem Reaction Hybrid Performance 720 für 2.499 €, dazu kommen Varianten bis zum Reaction Hybrid SLT 800 für 4.799 €. Die Modelle mit 720 Wh kosten zwischen 2.499 € und 2.999 €, die mit 800 Wh zwischen 3.199 € und 4.799 €.',
           'Das Hardtail ist das einfachere und wartungsärmere Konzept. Wer es lieber komfortabler mag, liest den Ratgeber [E-Mountainbike kaufen](/ratgeber/e-mountainbike-kaufen/) zum Unterschied zum Fully. Mehr zur Marke steht unter [Cube E-Bikes](/marken/cube/).',
         ],
       },
@@ -286,7 +286,7 @@ export const COMMERCIAL_GUIDES_11: GuideArticle[] = [
       {
         heading: 'The 13 Cube Reaction hardtails in XXL',
         content: [
-          'The Cube Reaction Hybrid is a [hardtail e-mountain bike](/en/e-bikes/electric-mountain-bikes-hardtail/) with a Bosch motor in size XXL (29 inch). It starts with the Reaction Hybrid Performance 720 at €2,499, with variants up to the Reaction Hybrid SLT 800 at €4,799. The 720 Wh models cost between €2,499 and €2,999, the 800 Wh ones between €3,199 and €4,799.',
+          'The Cube Reaction Hybrid is a [hardtail e-mountain bike](/en/e-bikes/electric-mountain-bikes/hardtail/) with a Bosch motor in size XXL (29 inch). It starts with the Reaction Hybrid Performance 720 at €2,499, with variants up to the Reaction Hybrid SLT 800 at €4,799. The 720 Wh models cost between €2,499 and €2,999, the 800 Wh ones between €3,199 and €4,799.',
           'The hardtail is the simpler, lower-maintenance concept. If you prefer more comfort, read the guide [Buy an electric mountain bike](/en/guides/buy-electric-mountain-bike/) on the difference to a full-suspension bike. More on the make at [Cube e-bikes](/en/brands/cube/).',
         ],
       },
