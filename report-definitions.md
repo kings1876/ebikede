@@ -13,3 +13,4 @@
 - 2026-12-15: Delivery & shipping (transactional) + e-bikes for seniors (commercial) guides, DE+EN (docs/blog-report-2026-12-15.html)
 - 2026-12-16: Returning an e-bike (transactional) + belt-drive e-bikes (commercial) guides, DE+EN (docs/blog-report-2026-12-16.html)
 - 2026-12-17: E-bike warranty (transactional) + electric gravel and road bikes (commercial) guides, DE+EN (docs/blog-report-2026-12-17.html)
+- 2026-12-18: Frame size (transactional) + XXL e-bikes for tall riders (commercial) guides, DE+EN (docs/blog-report-2026-12-18.html)
