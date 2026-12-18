@@ -71,3 +71,11 @@
 - e-bike-garantie-mangel/hero: Unsplash oMpzHtd5qB0 by Anton Savinov (https://unsplash.com/photos/a-man-working-on-a-bike-in-a-bike-shop-oMpzHtd5qB0) — Unsplash License; "a man working on a bike in a bike shop"
 - e-bike-garantie-mangel/inline-1: Unsplash d284XSho6gU by Bohdan Kadun (https://unsplash.com/photos/a-close-up-of-a-person-working-on-a-bike-d284XSho6gU) — Unsplash License; "a close up of a person working on a bike"
 - e-bike-garantie-mangel/inline-2: Unsplash mTslIt14OUo by Giorgio Tomassetti (https://unsplash.com/photos/person-typing-on-a-laptop-computer-screen-mTslIt14OUo) — Unsplash License; "person typing on a laptop computer screen"
+
+## Guide images (18 Dec 2026)
+- e-bike-rahmengroesse-bestellen/hero: Unsplash 8V3MTXhNm-A by Ekaterina Grosheva (https://unsplash.com/photos/a-person-holding-a-measuring-tape-on-a-pink-surface-8V3MTXhNm-A) — Unsplash License
+- e-bike-rahmengroesse-bestellen/inline-1: Unsplash cghJazlsiH0 by Katja Ano (https://unsplash.com/photos/a-close-up-of-many-different-colored-bicycles-cghJazlsiH0) — Unsplash License
+- e-bike-rahmengroesse-bestellen/inline-2: Unsplash 9D18SHig-LA by Hiboy (https://unsplash.com/photos/woman-riding-an-electric-bicycle-on-a-city-street-9D18SHig-LA) — Unsplash License
+- xxl-e-bike-grosse-menschen/hero: Unsplash nPOtzvGLYW0 by Jonny Kennaugh (https://unsplash.com/photos/man-riding-bicycle-on-road-during-daytime-nPOtzvGLYW0) — Unsplash License
+- xxl-e-bike-grosse-menschen/inline-1: Unsplash tXv7nRdf-nE by Jahanzeb Ahsan (https://unsplash.com/photos/a-man-riding-a-bike-down-a-street-next-to-tall-buildings-tXv7nRdf-nE) — Unsplash License
+- xxl-e-bike-grosse-menschen/inline-2: Unsplash e4tjd_Og2tE by KINGBULL Bikes (https://unsplash.com/photos/two-people-riding-electric-bikes-down-a-street-e4tjd_Og2tE) — Unsplash License

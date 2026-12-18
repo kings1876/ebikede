@@ -13,11 +13,11 @@ interface Criteria {
 }
 
 const BY_CATEGORY: Record<string, string[]> = {
-  'e-citybikes': ['e-citybike-kaufen', 'e-bike-pendler-kaufen'],
-  'e-trekkingbikes': ['trekking-e-bike-kaufen', 'e-bike-pendler-kaufen'],
+  'e-citybikes': ['e-citybike-kaufen', 'e-bike-rahmengroesse-bestellen', 'e-bike-pendler-kaufen'],
+  'e-trekkingbikes': ['trekking-e-bike-kaufen', 'xxl-e-bike-grosse-menschen', 'e-bike-pendler-kaufen'],
   'e-mountainbikes': ['e-mountainbike-kaufen'],
   'e-mountainbikes-fully': ['e-mountainbike-kaufen'],
-  'e-mountainbikes-hardtail': ['e-mountainbike-kaufen'],
+  'e-mountainbikes-hardtail': ['e-mountainbike-kaufen', 'xxl-e-bike-grosse-menschen'],
   's-pedelecs': ['s-pedelec-kaufen', 'e-bike-riemenantrieb', 'e-bike-recht'],
   'e-faltraeder': ['e-faltrad-kaufen', 'e-bike-riemenantrieb'],
   'e-lastenraeder': ['e-lastenrad-kaufen'],

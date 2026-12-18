@@ -8,6 +8,7 @@ import { COMMERCIAL_GUIDES_7 } from './guides-commercial-7';
 import { COMMERCIAL_GUIDES_8 } from './guides-commercial-8';
 import { COMMERCIAL_GUIDES_9 } from './guides-commercial-9';
 import { COMMERCIAL_GUIDES_10 } from './guides-commercial-10';
+import { COMMERCIAL_GUIDES_11 } from './guides-commercial-11';
 export interface GuideLink {
   de: string;
   en: string;
@@ -797,7 +798,7 @@ const BASE_GUIDES: GuideArticle[] = [
   },
 ];
 
-const ALL_GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6, ...COMMERCIAL_GUIDES_7, ...COMMERCIAL_GUIDES_8, ...COMMERCIAL_GUIDES_9, ...COMMERCIAL_GUIDES_10];
+const ALL_GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6, ...COMMERCIAL_GUIDES_7, ...COMMERCIAL_GUIDES_8, ...COMMERCIAL_GUIDES_9, ...COMMERCIAL_GUIDES_10, ...COMMERCIAL_GUIDES_11];
 
 // Older guides link to the newest ones from the start of their related list, so the new pages get internal links from established ones.
 const DELIVERY: GuideLink = { de: '/ratgeber/e-bike-lieferung-versand/', en: '/en/guides/e-bike-delivery/', labelDe: 'E-Bike Lieferung & Versand', labelEn: 'E-bike delivery & shipping' };
@@ -806,9 +807,20 @@ const RETURN: GuideLink = { de: '/ratgeber/e-bike-rueckgabe-widerruf/', en: '/en
 const BELT: GuideLink = { de: '/ratgeber/e-bike-riemenantrieb/', en: '/en/guides/belt-drive-e-bike/', labelDe: 'E-Bike mit Riemenantrieb', labelEn: 'Belt-drive e-bikes' };
 const WARRANTY: GuideLink = { de: '/ratgeber/e-bike-garantie-mangel/', en: '/en/guides/e-bike-warranty-claim/', labelDe: 'E-Bike Garantie & Mangel melden', labelEn: 'E-bike warranty: report a defect' };
 const GRAVEL: GuideLink = { de: '/ratgeber/e-gravelbike-e-rennrad/', en: '/en/guides/electric-gravel-road-bikes/', labelDe: 'E-Gravelbike & E-Rennrad im Vergleich', labelEn: 'Electric gravel & road bikes compared' };
+const FRAME: GuideLink = { de: '/ratgeber/e-bike-rahmengroesse-bestellen/', en: '/en/guides/e-bike-frame-size-order/', labelDe: 'E-Bike Rahmengröße richtig bestellen', labelEn: 'E-bike frame size: order the right one' };
+const XXL: GuideLink = { de: '/ratgeber/xxl-e-bike-grosse-menschen/', en: '/en/guides/xxl-e-bikes-tall-riders/', labelDe: 'XXL E-Bike für große Menschen', labelEn: 'XXL e-bikes for tall riders' };
 const INBOUND: Record<string, GuideLink[]> = {
-  'e-mountainbike-kaufen': [GRAVEL],
-  'trekking-e-bike-kaufen': [GRAVEL],
+  'beste-e-bike-marken': [XXL, SENIORS],
+  'e-bike-akku-reichweite': [XXL, SENIORS, WARRANTY],
+  'e-bike-herren-kaufen': [XXL, FRAME],
+  'trekking-e-bike-kaufen': [XXL, GRAVEL],
+  'e-mountainbike-kaufen': [XXL, GRAVEL],
+  'e-citybike-kaufen': [FRAME, SENIORS],
+  'e-bike-senioren': [FRAME],
+  'e-bike-damen-kaufen': [FRAME, SENIORS],
+  'e-bike-angebot-anfordern': [FRAME, DELIVERY, RETURN],
+  'e-bike-online-kaufen': [FRAME, DELIVERY, RETURN, WARRANTY],
+  'e-bike-kaufberatung': [FRAME, DELIVERY, SENIORS],
   'beste-e-bikes-unter-3000-euro': [GRAVEL],
   'e-bike-lieferung-versand': [RETURN, WARRANTY],
   'e-bike-recht': [RETURN, WARRANTY],
@@ -816,16 +828,9 @@ const INBOUND: Record<string, GuideLink[]> = {
   'e-bike-pendler-kaufen': [BELT],
   'e-faltrad-kaufen': [BELT],
   's-pedelec-kaufen': [BELT],
-  'e-bike-online-kaufen': [DELIVERY, RETURN, WARRANTY],
-  'e-bike-angebot-anfordern': [DELIVERY, RETURN],
   'e-bike-zahlung': [DELIVERY, RETURN, WARRANTY],
-  'e-bike-kaufberatung': [DELIVERY, SENIORS],
-  'e-bike-damen-kaufen': [SENIORS],
-  'e-citybike-kaufen': [SENIORS],
   'e-bike-pflege-wartung': [DELIVERY, BELT, WARRANTY],
-  'e-bike-akku-reichweite': [SENIORS, WARRANTY],
   'e-bike-guenstig-kaufen': [DELIVERY],
-  'beste-e-bike-marken': [SENIORS],
 };
 
 export const GUIDES: GuideArticle[] = ALL_GUIDES.map((g) => {
