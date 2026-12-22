@@ -79,3 +79,11 @@
 - xxl-e-bike-grosse-menschen/hero: Unsplash nPOtzvGLYW0 by Jonny Kennaugh (https://unsplash.com/photos/man-riding-bicycle-on-road-during-daytime-nPOtzvGLYW0) — Unsplash License
 - xxl-e-bike-grosse-menschen/inline-1: Unsplash tXv7nRdf-nE by Jahanzeb Ahsan (https://unsplash.com/photos/a-man-riding-a-bike-down-a-street-next-to-tall-buildings-tXv7nRdf-nE) — Unsplash License
 - xxl-e-bike-grosse-menschen/inline-2: Unsplash e4tjd_Og2tE by KINGBULL Bikes (https://unsplash.com/photos/two-people-riding-electric-bikes-down-a-street-e4tjd_Og2tE) — Unsplash License
+
+## Guide images (22 Dec 2026)
+- e-bike-zubehoer-bestellen/hero: Unsplash AV9c8hWk_8Y by Danilo Lessa Bernardineli (https://unsplash.com/photos/a-bicycle-helmet-sitting-on-top-of-a-stone-wall-AV9c8hWk_8Y) — Unsplash License
+- e-bike-zubehoer-bestellen/inline-1: Unsplash WO-3DsZqOBk by Gabriele Diwald (https://unsplash.com/photos/black-bicycle-locked-to-metal-post-WO-3DsZqOBk) — Unsplash License
+- e-bike-zubehoer-bestellen/inline-2: Unsplash 5l-sMI0wguo by David Bole (https://unsplash.com/photos/a-silhouette-of-a-bike-with-a-bag-on-the-back-of-it-5l-sMI0wguo) — Unsplash License
+- e-bike-yamaha-motor/hero: Unsplash k_76BsRGSWM by Tim Foster (https://unsplash.com/photos/man-in-black-jacket-riding-black-mountain-bike-on-brown-dirt-road-between-green-trees-during-k_76BsRGSWM) — Unsplash License
+- e-bike-yamaha-motor/inline-1: Unsplash hwMNghJILXk by Halex Draumt (https://unsplash.com/photos/a-couple-of-people-riding-bikes-down-a-dirt-road-hwMNghJILXk) — Unsplash License
+- e-bike-yamaha-motor/inline-2: Unsplash M-YXsRRml_w by Tim Foster (https://unsplash.com/photos/man-riding-bicycle-in-forest-during-daytime-M-YXsRRml_w) — Unsplash License

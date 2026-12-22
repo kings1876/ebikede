@@ -9,6 +9,7 @@ import { COMMERCIAL_GUIDES_8 } from './guides-commercial-8';
 import { COMMERCIAL_GUIDES_9 } from './guides-commercial-9';
 import { COMMERCIAL_GUIDES_10 } from './guides-commercial-10';
 import { COMMERCIAL_GUIDES_11 } from './guides-commercial-11';
+import { COMMERCIAL_GUIDES_12 } from './guides-commercial-12';
 export interface GuideLink {
   de: string;
   en: string;
@@ -798,7 +799,7 @@ const BASE_GUIDES: GuideArticle[] = [
   },
 ];
 
-const ALL_GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6, ...COMMERCIAL_GUIDES_7, ...COMMERCIAL_GUIDES_8, ...COMMERCIAL_GUIDES_9, ...COMMERCIAL_GUIDES_10, ...COMMERCIAL_GUIDES_11];
+const ALL_GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6, ...COMMERCIAL_GUIDES_7, ...COMMERCIAL_GUIDES_8, ...COMMERCIAL_GUIDES_9, ...COMMERCIAL_GUIDES_10, ...COMMERCIAL_GUIDES_11, ...COMMERCIAL_GUIDES_12];
 
 // Older guides link to the newest ones from the start of their related list, so the new pages get internal links from established ones.
 const DELIVERY: GuideLink = { de: '/ratgeber/e-bike-lieferung-versand/', en: '/en/guides/e-bike-delivery/', labelDe: 'E-Bike Lieferung & Versand', labelEn: 'E-bike delivery & shipping' };
@@ -809,28 +810,33 @@ const WARRANTY: GuideLink = { de: '/ratgeber/e-bike-garantie-mangel/', en: '/en/
 const GRAVEL: GuideLink = { de: '/ratgeber/e-gravelbike-e-rennrad/', en: '/en/guides/electric-gravel-road-bikes/', labelDe: 'E-Gravelbike & E-Rennrad im Vergleich', labelEn: 'Electric gravel & road bikes compared' };
 const FRAME: GuideLink = { de: '/ratgeber/e-bike-rahmengroesse-bestellen/', en: '/en/guides/e-bike-frame-size-order/', labelDe: 'E-Bike Rahmengröße richtig bestellen', labelEn: 'E-bike frame size: order the right one' };
 const XXL: GuideLink = { de: '/ratgeber/xxl-e-bike-grosse-menschen/', en: '/en/guides/xxl-e-bikes-tall-riders/', labelDe: 'XXL E-Bike für große Menschen', labelEn: 'XXL e-bikes for tall riders' };
+const ACCESSORIES: GuideLink = { de: '/ratgeber/e-bike-zubehoer-bestellen/', en: '/en/guides/order-e-bike-accessories/', labelDe: 'E-Bike Zubehör bestellen', labelEn: 'Order e-bike accessories' };
+const YAMAHA: GuideLink = { de: '/ratgeber/e-bike-yamaha-motor/', en: '/en/guides/yamaha-motor-e-bike/', labelDe: 'E-Bike mit Yamaha-Motor', labelEn: 'E-bikes with Yamaha motor' };
 const INBOUND: Record<string, GuideLink[]> = {
-  'beste-e-bike-marken': [XXL, SENIORS],
-  'e-bike-akku-reichweite': [XXL, SENIORS, WARRANTY],
+  'beste-e-bike-marken': [YAMAHA, XXL, SENIORS],
+  'e-bike-akku-reichweite': [YAMAHA, ACCESSORIES, XXL, SENIORS, WARRANTY],
   'e-bike-herren-kaufen': [XXL, FRAME],
-  'trekking-e-bike-kaufen': [XXL, GRAVEL],
-  'e-mountainbike-kaufen': [XXL, GRAVEL],
+  'trekking-e-bike-kaufen': [YAMAHA, XXL, GRAVEL],
+  'e-mountainbike-kaufen': [YAMAHA, XXL, GRAVEL],
   'e-citybike-kaufen': [FRAME, SENIORS],
   'e-bike-senioren': [FRAME],
-  'e-bike-damen-kaufen': [FRAME, SENIORS],
-  'e-bike-angebot-anfordern': [FRAME, DELIVERY, RETURN],
-  'e-bike-online-kaufen': [FRAME, DELIVERY, RETURN, WARRANTY],
+  'e-bike-damen-kaufen': [ACCESSORIES, FRAME, SENIORS],
+  'e-bike-angebot-anfordern': [ACCESSORIES, FRAME, DELIVERY, RETURN],
+  'e-bike-online-kaufen': [ACCESSORIES, FRAME, DELIVERY, RETURN, WARRANTY],
   'e-bike-kaufberatung': [FRAME, DELIVERY, SENIORS],
   'beste-e-bikes-unter-3000-euro': [GRAVEL],
   'e-bike-lieferung-versand': [RETURN, WARRANTY],
   'e-bike-recht': [RETURN, WARRANTY],
-  'e-bike-motor-mittelmotor-nabenmotor': [BELT, GRAVEL],
-  'e-bike-pendler-kaufen': [BELT],
+  'e-bike-motor-mittelmotor-nabenmotor': [YAMAHA, BELT, GRAVEL],
+  'e-bike-pendler-kaufen': [ACCESSORIES, BELT],
   'e-faltrad-kaufen': [BELT],
   's-pedelec-kaufen': [BELT],
   'e-bike-zahlung': [DELIVERY, RETURN, WARRANTY],
-  'e-bike-pflege-wartung': [DELIVERY, BELT, WARRANTY],
+  'e-bike-pflege-wartung': [ACCESSORIES, DELIVERY, BELT, WARRANTY],
   'e-bike-guenstig-kaufen': [DELIVERY],
+  'e-bike-versicherung': [ACCESSORIES],
+  'e-lastenrad-kaufen': [ACCESSORIES],
+  'xxl-e-bike-grosse-menschen': [YAMAHA],
 };
 
 export const GUIDES: GuideArticle[] = ALL_GUIDES.map((g) => {
