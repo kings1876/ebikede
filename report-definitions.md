@@ -15,3 +15,4 @@
 - 2026-12-17: E-bike warranty (transactional) + electric gravel and road bikes (commercial) guides, DE+EN (docs/blog-report-2026-12-17.html)
 - 2026-12-18: Frame size (transactional) + XXL e-bikes for tall riders (commercial) guides, DE+EN (docs/blog-report-2026-12-18.html)
 - 2026-12-22: Accessories ordering (transactional) + e-bikes with Yamaha motor (commercial) guides, DE+EN (docs/blog-report-2026-12-22.html)
+- 2026-12-24: Winter ordering (transactional) + 800 Wh e-bikes (commercial) guides, DE+EN (docs/blog-report-2026-12-24.html)
