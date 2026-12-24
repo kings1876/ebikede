@@ -87,3 +87,11 @@
 - e-bike-yamaha-motor/hero: Unsplash k_76BsRGSWM by Tim Foster (https://unsplash.com/photos/man-in-black-jacket-riding-black-mountain-bike-on-brown-dirt-road-between-green-trees-during-k_76BsRGSWM) — Unsplash License
 - e-bike-yamaha-motor/inline-1: Unsplash hwMNghJILXk by Halex Draumt (https://unsplash.com/photos/a-couple-of-people-riding-bikes-down-a-dirt-road-hwMNghJILXk) — Unsplash License
 - e-bike-yamaha-motor/inline-2: Unsplash M-YXsRRml_w by Tim Foster (https://unsplash.com/photos/man-riding-bicycle-in-forest-during-daytime-M-YXsRRml_w) — Unsplash License
+
+## Guide images (24 Dec 2026)
+- e-bike-im-winter-bestellen/hero: Unsplash sMP5cn7-Lz8 by Dmitrii Vaccinium (https://unsplash.com/photos/a-man-riding-a-bike-down-a-snow-covered-road-sMP5cn7-Lz8) — Unsplash License
+- e-bike-im-winter-bestellen/inline-1: Unsplash 6kt_u-vE8y8 by chris robert (https://unsplash.com/photos/a-bicycle-parked-next-to-a-bench-in-the-snow-6kt_u-vE8y8) — Unsplash License
+- e-bike-im-winter-bestellen/inline-2: Unsplash vtMQ7xarCCw by Denise Jans (https://unsplash.com/photos/woman-in-brown-coat-riding-bicycle-on-snow-covered-road-during-daytime-vtMQ7xarCCw) — Unsplash License
+- e-bike-800-wh-akku/hero: Unsplash Gi0OMNguFaw by Viktor Bystrov (https://unsplash.com/photos/cyclist-on-winding-forest-road-Gi0OMNguFaw) — Unsplash License
+- e-bike-800-wh-akku/inline-1: Unsplash 8tCC9sv3Ww8 by Miroslav Ziemianczyk (https://unsplash.com/photos/person-on-mountain-bike-at-dusk-8tCC9sv3Ww8) — Unsplash License
+- e-bike-800-wh-akku/inline-2: Unsplash 35qmurRrwJw by piotr sawejko (https://unsplash.com/photos/a-man-riding-a-bike-on-top-of-a-mountain-35qmurRrwJw) — Unsplash License
