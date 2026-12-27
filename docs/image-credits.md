@@ -95,3 +95,11 @@
 - e-bike-800-wh-akku/hero: Unsplash Gi0OMNguFaw by Viktor Bystrov (https://unsplash.com/photos/cyclist-on-winding-forest-road-Gi0OMNguFaw) — Unsplash License
 - e-bike-800-wh-akku/inline-1: Unsplash 8tCC9sv3Ww8 by Miroslav Ziemianczyk (https://unsplash.com/photos/person-on-mountain-bike-at-dusk-8tCC9sv3Ww8) — Unsplash License
 - e-bike-800-wh-akku/inline-2: Unsplash 35qmurRrwJw by piotr sawejko (https://unsplash.com/photos/a-man-riding-a-bike-on-top-of-a-mountain-35qmurRrwJw) — Unsplash License
+
+## Guide images (27 Dec 2026)
+- e-bike-als-geschenk-bestellen/hero: Unsplash pQ-ZWjx4j8Q by Kevin Dowling (https://unsplash.com/photos/women-look-at-a-decorated-bicycle-in-a-shop-window-pQ-ZWjx4j8Q) — Unsplash License
+- e-bike-als-geschenk-bestellen/inline-1: Unsplash FvMkPcsab8Y by Elizabeth Jamieson (https://unsplash.com/photos/violet-and-white-dutch-bike-FvMkPcsab8Y) — Unsplash License
+- e-bike-als-geschenk-bestellen/inline-2: Unsplash CsAHZVYzpZo by Polina Rytova (https://unsplash.com/photos/man-and-woman-on-bikes-in-highway-CsAHZVYzpZo) — Unsplash License
+- cube-oder-haibike/hero: Unsplash it_TxzA4sqk by FrontRowSociety_net Andreas Conrad (https://unsplash.com/photos/people-riding-electric-bicycles-on-path-it_TxzA4sqk) — Unsplash License
+- cube-oder-haibike/inline-1: Unsplash 95-YnGEj-wA by Tessa Rampersad (https://unsplash.com/photos/three-men-biking-on-asphalt-road-95-YnGEj-wA) — Unsplash License
+- cube-oder-haibike/inline-2: Unsplash S9L47l_iYv8 by Rob Martin (https://unsplash.com/photos/a-man-riding-a-bike-down-a-dirt-road-S9L47l_iYv8) — Unsplash License
