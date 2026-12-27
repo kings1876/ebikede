@@ -16,3 +16,4 @@
 - 2026-12-18: Frame size (transactional) + XXL e-bikes for tall riders (commercial) guides, DE+EN (docs/blog-report-2026-12-18.html)
 - 2026-12-22: Accessories ordering (transactional) + e-bikes with Yamaha motor (commercial) guides, DE+EN (docs/blog-report-2026-12-22.html)
 - 2026-12-24: Winter ordering (transactional) + 800 Wh e-bikes (commercial) guides, DE+EN (docs/blog-report-2026-12-24.html)
+- 2026-12-27: Gift ordering (transactional) + Cube vs Haibike (commercial) guides, DE+EN (docs/blog-report-2026-12-27.html)
