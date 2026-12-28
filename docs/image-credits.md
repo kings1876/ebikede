@@ -103,3 +103,11 @@
 - cube-oder-haibike/hero: Unsplash it_TxzA4sqk by FrontRowSociety_net Andreas Conrad (https://unsplash.com/photos/people-riding-electric-bicycles-on-path-it_TxzA4sqk) — Unsplash License
 - cube-oder-haibike/inline-1: Unsplash 95-YnGEj-wA by Tessa Rampersad (https://unsplash.com/photos/three-men-biking-on-asphalt-road-95-YnGEj-wA) — Unsplash License
 - cube-oder-haibike/inline-2: Unsplash S9L47l_iYv8 by Rob Martin (https://unsplash.com/photos/a-man-riding-a-bike-down-a-dirt-road-S9L47l_iYv8) — Unsplash License
+
+## Guide images (28 Dec 2026)
+- zwei-e-bikes-bestellen/hero: Unsplash _17utpYweyM by TruckRun (https://unsplash.com/photos/a-couple-of-people-riding-bikes-down-a-street-_17utpYweyM) — Unsplash License
+- zwei-e-bikes-bestellen/inline-1: Unsplash mPqo7JYGPI0 by Viktor Bystrov (https://unsplash.com/photos/black-and-gray-bicycles-on-sidewalk-mPqo7JYGPI0) — Unsplash License
+- zwei-e-bikes-bestellen/inline-2: Unsplash rfuOpSqD0ks by Ben Guernsey (https://unsplash.com/photos/a-group-of-people-riding-bikes-down-a-dirt-road-rfuOpSqD0ks) — Unsplash License
+- e-bike-bis-4000-euro/hero: Unsplash AJ11OhGy_7M by Patrick Hendry (https://unsplash.com/photos/man-in-black-shirt-riding-on-black-mountain-bike-during-daytime-AJ11OhGy_7M) — Unsplash License
+- e-bike-bis-4000-euro/inline-1: Unsplash PxIN0g2XIYg by Ross Sneddon (https://unsplash.com/photos/person-in-black-jacket-and-black-pants-with-green-backpack-riding-on-black-motorcycle-during-daytime-PxIN0g2XIYg) — Unsplash License
+- e-bike-bis-4000-euro/inline-2: Unsplash ZlJ6qFInqQE by Kay Liedl (https://unsplash.com/photos/man-riding-bicycle-on-top-of-mountain-ZlJ6qFInqQE) — Unsplash License

@@ -12,6 +12,7 @@ import { COMMERCIAL_GUIDES_11 } from './guides-commercial-11';
 import { COMMERCIAL_GUIDES_12 } from './guides-commercial-12';
 import { COMMERCIAL_GUIDES_13 } from './guides-commercial-13';
 import { COMMERCIAL_GUIDES_14 } from './guides-commercial-14';
+import { COMMERCIAL_GUIDES_15 } from './guides-commercial-15';
 export interface GuideLink {
   de: string;
   en: string;
@@ -801,7 +802,7 @@ const BASE_GUIDES: GuideArticle[] = [
   },
 ];
 
-const ALL_GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6, ...COMMERCIAL_GUIDES_7, ...COMMERCIAL_GUIDES_8, ...COMMERCIAL_GUIDES_9, ...COMMERCIAL_GUIDES_10, ...COMMERCIAL_GUIDES_11, ...COMMERCIAL_GUIDES_12, ...COMMERCIAL_GUIDES_13, ...COMMERCIAL_GUIDES_14];
+const ALL_GUIDES: GuideArticle[] = [...BASE_GUIDES, ...COMMERCIAL_GUIDES, ...COMMERCIAL_GUIDES_2, ...COMMERCIAL_GUIDES_3, ...COMMERCIAL_GUIDES_4, ...COMMERCIAL_GUIDES_5, ...COMMERCIAL_GUIDES_6, ...COMMERCIAL_GUIDES_7, ...COMMERCIAL_GUIDES_8, ...COMMERCIAL_GUIDES_9, ...COMMERCIAL_GUIDES_10, ...COMMERCIAL_GUIDES_11, ...COMMERCIAL_GUIDES_12, ...COMMERCIAL_GUIDES_13, ...COMMERCIAL_GUIDES_14, ...COMMERCIAL_GUIDES_15];
 
 // Older guides link to the newest ones from the start of their related list, so the new pages get internal links from established ones.
 const DELIVERY: GuideLink = { de: '/ratgeber/e-bike-lieferung-versand/', en: '/en/guides/e-bike-delivery/', labelDe: 'E-Bike Lieferung & Versand', labelEn: 'E-bike delivery & shipping' };
@@ -818,20 +819,22 @@ const WINTER: GuideLink = { de: '/ratgeber/e-bike-im-winter-bestellen/', en: '/e
 const WH800: GuideLink = { de: '/ratgeber/e-bike-800-wh-akku/', en: '/en/guides/800-wh-battery-e-bikes/', labelDe: 'E-Bike mit 800-Wh-Akku', labelEn: '800 Wh battery e-bikes' };
 const GIFT: GuideLink = { de: '/ratgeber/e-bike-als-geschenk-bestellen/', en: '/en/guides/order-e-bike-as-a-gift/', labelDe: 'E-Bike als Geschenk bestellen', labelEn: 'Order an e-bike as a gift' };
 const CUBEHAI: GuideLink = { de: '/ratgeber/cube-oder-haibike/', en: '/en/guides/cube-vs-haibike/', labelDe: 'Cube oder Haibike?', labelEn: 'Cube vs Haibike' };
+const PAIR: GuideLink = { de: '/ratgeber/zwei-e-bikes-bestellen/', en: '/en/guides/order-two-e-bikes/', labelDe: 'Zwei E-Bikes für Paare bestellen', labelEn: 'Order two e-bikes as a couple' };
+const U4000: GuideLink = { de: '/ratgeber/e-bike-bis-4000-euro/', en: '/en/guides/e-bikes-under-4000-euros/', labelDe: 'E-Bike bis 4.000 Euro', labelEn: 'E-bikes under €4,000' };
 const INBOUND: Record<string, GuideLink[]> = {
   'beste-e-bike-marken': [CUBEHAI, WH800, YAMAHA, XXL, SENIORS],
   'e-bike-akku-reichweite': [WH800, WINTER, YAMAHA, ACCESSORIES, XXL, SENIORS, WARRANTY],
   'e-bike-herren-kaufen': [XXL, FRAME],
-  'trekking-e-bike-kaufen': [CUBEHAI, WH800, YAMAHA, XXL, GRAVEL],
+  'trekking-e-bike-kaufen': [U4000, CUBEHAI, WH800, YAMAHA, XXL, GRAVEL],
   'e-mountainbike-kaufen': [CUBEHAI, WH800, YAMAHA, XXL, GRAVEL],
-  'e-citybike-kaufen': [FRAME, SENIORS],
-  'e-bike-senioren': [FRAME],
+  'e-citybike-kaufen': [U4000, FRAME, SENIORS],
+  'e-bike-senioren': [PAIR, FRAME],
   'e-bike-damen-kaufen': [ACCESSORIES, FRAME, SENIORS],
-  'e-bike-angebot-anfordern': [ACCESSORIES, FRAME, DELIVERY, RETURN],
-  'e-bike-online-kaufen': [GIFT, WINTER, ACCESSORIES, FRAME, DELIVERY, RETURN, WARRANTY],
-  'e-bike-kaufberatung': [CUBEHAI, GIFT, WINTER, FRAME, DELIVERY, SENIORS],
-  'beste-e-bikes-unter-3000-euro': [CUBEHAI, GRAVEL],
-  'e-bike-lieferung-versand': [GIFT, WINTER, RETURN, WARRANTY],
+  'e-bike-angebot-anfordern': [PAIR, ACCESSORIES, FRAME, DELIVERY, RETURN],
+  'e-bike-online-kaufen': [PAIR, GIFT, WINTER, ACCESSORIES, FRAME, DELIVERY, RETURN, WARRANTY],
+  'e-bike-kaufberatung': [U4000, CUBEHAI, GIFT, WINTER, FRAME, DELIVERY, SENIORS],
+  'beste-e-bikes-unter-3000-euro': [U4000, CUBEHAI, GRAVEL],
+  'e-bike-lieferung-versand': [PAIR, GIFT, WINTER, RETURN, WARRANTY],
   'e-bike-recht': [RETURN, WARRANTY],
   'e-bike-motor-mittelmotor-nabenmotor': [WH800, YAMAHA, BELT, GRAVEL],
   'e-bike-pendler-kaufen': [WINTER, ACCESSORIES, BELT],
@@ -839,15 +842,17 @@ const INBOUND: Record<string, GuideLink[]> = {
   's-pedelec-kaufen': [BELT],
   'e-bike-zahlung': [DELIVERY, RETURN, WARRANTY],
   'e-bike-pflege-wartung': [WINTER, ACCESSORIES, DELIVERY, BELT, WARRANTY],
-  'e-bike-guenstig-kaufen': [GIFT, DELIVERY],
+  'e-bike-guenstig-kaufen': [U4000, GIFT, DELIVERY],
   'e-bike-versicherung': [ACCESSORIES],
   'e-lastenrad-kaufen': [WH800, ACCESSORIES],
   'xxl-e-bike-grosse-menschen': [YAMAHA],
-  'e-bike-zubehoer-bestellen': [GIFT, WINTER],
+  'e-bike-zubehoer-bestellen': [PAIR, GIFT, WINTER],
   'e-bike-yamaha-motor': [CUBEHAI, WH800],
-  'e-bike-rahmengroesse-bestellen': [GIFT],
+  'e-bike-rahmengroesse-bestellen': [PAIR, GIFT],
   'e-bike-im-winter-bestellen': [GIFT],
-  'e-bike-800-wh-akku': [CUBEHAI],
+  'e-bike-800-wh-akku': [U4000, CUBEHAI],
+  'e-bike-als-geschenk-bestellen': [PAIR],
+  'cube-oder-haibike': [U4000],
 };
 
 export const GUIDES: GuideArticle[] = ALL_GUIDES.map((g) => {
