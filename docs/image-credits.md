@@ -111,3 +111,11 @@
 - e-bike-bis-4000-euro/hero: Unsplash AJ11OhGy_7M by Patrick Hendry (https://unsplash.com/photos/man-in-black-shirt-riding-on-black-mountain-bike-during-daytime-AJ11OhGy_7M) — Unsplash License
 - e-bike-bis-4000-euro/inline-1: Unsplash PxIN0g2XIYg by Ross Sneddon (https://unsplash.com/photos/person-in-black-jacket-and-black-pants-with-green-backpack-riding-on-black-motorcycle-during-daytime-PxIN0g2XIYg) — Unsplash License
 - e-bike-bis-4000-euro/inline-2: Unsplash ZlJ6qFInqQE by Kay Liedl (https://unsplash.com/photos/man-riding-bicycle-on-top-of-mountain-ZlJ6qFInqQE) — Unsplash License
+
+## Guide images (30 Dec 2026)
+- e-bike-vorjahresmodell-bestellen/hero: Unsplash 3amdrkkozvU by Gary Scott (https://unsplash.com/photos/a-group-of-bicycles-parked-on-a-sidewalk-3amdrkkozvU) — Unsplash License
+- e-bike-vorjahresmodell-bestellen/inline-1: Unsplash HJuJKW7ATaQ by Munbaik Cycling Clothing (https://unsplash.com/photos/man-in-red-tank-top-riding-on-black-road-bike-during-daytime-HJuJKW7ATaQ) — Unsplash License
+- e-bike-vorjahresmodell-bestellen/inline-2: Unsplash 6DTGGRoW5WI by Zoltan Tasi (https://unsplash.com/photos/black-and-gray-city-bike-leaning-on-white-wall-6DTGGRoW5WI) — Unsplash License
+- bosch-oder-yamaha-motor/hero: Unsplash 9c1YBlGVhLk by Tim Foster (https://unsplash.com/photos/a-man-riding-a-mountain-bike-through-a-forest-9c1YBlGVhLk) — Unsplash License
+- bosch-oder-yamaha-motor/inline-1: Unsplash 5ycLBsDqfBk by Gabriel H. (https://unsplash.com/photos/cyclist-rides-on-a-wet-rural-road-beside-green-fields-5ycLBsDqfBk) — Unsplash License
+- bosch-oder-yamaha-motor/inline-2: Unsplash vrFQA8uMvkE by Frederik Rosar (https://unsplash.com/photos/a-man-riding-a-bike-on-a-mountain-vrFQA8uMvkE) — Unsplash License
