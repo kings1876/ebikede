@@ -18,3 +18,4 @@
 - 2026-12-24: Winter ordering (transactional) + 800 Wh e-bikes (commercial) guides, DE+EN (docs/blog-report-2026-12-24.html)
 - 2026-12-27: Gift ordering (transactional) + Cube vs Haibike (commercial) guides, DE+EN (docs/blog-report-2026-12-27.html)
 - 2026-12-28: Ordering two e-bikes (transactional) + e-bikes under EUR 4,000 (commercial) guides, DE+EN (docs/blog-report-2026-12-28.html)
+- 2026-12-30: Previous model year ordering (transactional) + Bosch vs Yamaha (commercial) guides, DE+EN (docs/blog-report-2026-12-30.html)
