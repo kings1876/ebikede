@@ -6,7 +6,7 @@ import type { GuideArticle, GuideLink } from './guides';
 // advice by email for frame size questions; 14-day withdrawal, flat 79 EUR return within Germany, free freight delivery from 99 EUR otherwise 49 EUR, payment before dispatch (transfer or crypto, 10% off for crypto).
 // XXL figures (catalogue, checked 18 Dec 2026): 28 models offer an XXL, 2XL or 64 cm frame, 2,499 to 9,999 EUR: 13 Cube Reaction Hybrid hardtail MTBs (Bosch, 720 or 800 Wh, 2,499 to 4,799 EUR),
 // 11 trekking bikes (Winora Yucatan, Haibike Trekking and Cube Kathmandu, Yamaha 720 Wh or Bosch 800 Wh, 3,199 to 4,999 EUR) and 4 Canyon Endurace:ONfly road bikes (2XL, 3,999 to 9,999 EUR).
-// The shop does not state a maximum rider weight per model, so the post tells readers to check the manufacturer's limit and ask before ordering.
+// Not every product description states a permitted total weight, so the post tells readers to check the manufacturer's limit and ask before ordering.
 
 const L: Record<string, GuideLink> = {
   all: { de: '/e-bikes/', en: '/en/e-bikes/', labelDe: 'Alle E-Bikes', labelEn: 'All e-bikes' },
@@ -222,13 +222,13 @@ export const COMMERCIAL_GUIDES_11: GuideArticle[] = [
       '28 Modelle im Shop gibt es mit XXL-, 2XL- oder 64-cm-Rahmen: 13 Cube Reaction Hardtail-MTBs, 11 Trekkingräder und 4 Canyon E-Rennräder.',
       'Die Preise reichen von 2.499 € (Cube Reaction Hybrid Performance 720) bis 9.999 € (Canyon Endurace:ONfly Sub 10).',
       'Die XXL-Trekkingräder von Winora und Haibike haben einen Yamaha-Motor mit 720-Wh-Akku, die Cube Kathmandu und Reaction einen Bosch-Motor mit 800 Wh.',
-      'Prüfe die maximale Fahrerlast beim Hersteller. Wir nennen sie im Shop nicht je Modell, schreibe uns vor der Bestellung, wenn du dir unsicher bist.',
+      'Prüfe die maximale Fahrerlast beim Hersteller. Viele Produktbeschreibungen nennen das zulässige Gesamtgewicht, aber nicht alle. Schreibe uns vor der Bestellung, wenn du dir unsicher bist.',
     ],
     keyTakeawaysEn: [
       '28 models in the shop come with an XXL, 2XL or 64 cm frame: 13 Cube Reaction hardtail MTBs, 11 trekking bikes and 4 Canyon road bikes.',
       'Prices run from €2,499 (Cube Reaction Hybrid Performance 720) to €9,999 (Canyon Endurace:ONfly Sub 10).',
       'The XXL trekking bikes from Winora and Haibike have a Yamaha motor with a 720 Wh battery, the Cube Kathmandu and Reaction a Bosch motor with 800 Wh.',
-      'Check the maximum rider load with the manufacturer. We do not list it per model in the shop, so write to us before ordering if you are unsure.',
+      'Check the maximum rider load with the manufacturer. Many product descriptions state the permitted total weight, but not all. Write to us before ordering if you are unsure.',
     ],
     noteDe: 'Stand: Dezember 2026. Modelle, Größen, Preise, Motoren und Akkus stammen aus dem Katalog. Die zulässige Gesamtlast legt der Hersteller fest.',
     noteEn: 'As of December 2026. Models, sizes, prices, motors and batteries come from the catalogue. The permitted total load is set by the manufacturer.',
@@ -263,7 +263,7 @@ export const COMMERCIAL_GUIDES_11: GuideArticle[] = [
       {
         heading: 'Gewicht und Belastung prüfen',
         content: [
-          'Neben der Rahmenhöhe zählt die zulässige Gesamtlast aus Fahrer, Gepäck und Rad. Sie legt der Hersteller fest, wir führen sie im Shop nicht je Modell auf. Prüfe sie in den Unterlagen des Herstellers, und schreibe uns über [Kontakt](/kontakt/), wenn du vor der Bestellung eine Auskunft brauchst.',
+          'Neben der Rahmenhöhe zählt die zulässige Gesamtlast aus Fahrer, Gepäck und Rad. Sie legt der Hersteller fest, viele Produktbeschreibungen im Shop nennen sie, aber nicht alle. Prüfe sie in den Unterlagen des Herstellers, und schreibe uns über [Kontakt](/kontakt/), wenn du vor der Bestellung eine Auskunft brauchst.',
           'Ein größerer Akku hilft bei höherem Gewicht und langen Strecken, mehr dazu im Ratgeber [E-Bike Akku & Reichweite](/ratgeber/e-bike-akku-reichweite/).',
         ],
       },
@@ -306,7 +306,7 @@ export const COMMERCIAL_GUIDES_11: GuideArticle[] = [
       {
         heading: 'Check weight and load',
         content: [
-          'Besides frame height, the permitted total load of rider, luggage and bike counts. The manufacturer sets it, and we do not list it per model in the shop. Check it in the manufacturer\'s documents, and write to us via [contact](/en/contact/) if you need information before ordering.',
+          'Besides frame height, the permitted total load of rider, luggage and bike counts. The manufacturer sets it, and many product descriptions in the shop state it, but not all. Check it in the manufacturer\'s documents, and write to us via [contact](/en/contact/) if you need information before ordering.',
           'A bigger battery helps with higher weight and long distances, more in the guide [E-bike battery & range](/en/guides/battery-and-range/).',
         ],
       },
@@ -324,7 +324,7 @@ export const COMMERCIAL_GUIDES_11: GuideArticle[] = [
       ['Was kostet ein XXL-E-Bike?', 'Die Preise reichen von 2.499 € für das Cube Reaction Hybrid Performance 720 bis 9.999 € für das Canyon Endurace:ONfly Sub 10.'],
       ['Welche Motoren haben die XXL-Trekkingräder?', 'Die Winora Yucatan und Haibike Trekking haben meist einen Yamaha-Motor mit 720 Wh, das Haibike Trekking 7 und die Cube Kathmandu einen Bosch-Motor mit 800 Wh.'],
       ['Gibt es XXL auch mit Tiefeinstieg?', 'Ja, bei den Winora Yucatan X8, X10, X12 und X12 Pro sowie bei den Haibike Trekking 4, 5 und 7 gibt es XXL als Hochrahmen und als Tiefeinstieg.'],
-      ['Wo finde ich die maximale Fahrerlast?', 'Beim Hersteller. Wir führen sie im Shop nicht je Modell auf. Schreibe uns vor der Bestellung, wenn du eine Auskunft brauchst.'],
+      ['Wo finde ich die maximale Fahrerlast?', 'Beim Hersteller. Viele Produktbeschreibungen nennen das zulässige Gesamtgewicht, aber nicht alle. Schreibe uns vor der Bestellung, wenn du eine Auskunft brauchst.'],
       ['Kann ich zurückgeben, wenn der Rahmen nicht passt?', 'Ja, du hast 14 Tage Widerrufsrecht. Die Rücksendung eines sperrigen Fahrrads kostet pauschal 79 € innerhalb Deutschlands.'],
     ],
     faqEn: [
@@ -332,7 +332,7 @@ export const COMMERCIAL_GUIDES_11: GuideArticle[] = [
       ['What does an XXL e-bike cost?', 'Prices run from €2,499 for the Cube Reaction Hybrid Performance 720 to €9,999 for the Canyon Endurace:ONfly Sub 10.'],
       ['Which motors do the XXL trekking bikes have?', 'The Winora Yucatan and Haibike Trekking mostly have a Yamaha motor with 720 Wh, the Haibike Trekking 7 and the Cube Kathmandu a Bosch motor with 800 Wh.'],
       ['Is XXL also available as a step-through?', 'Yes, the Winora Yucatan X8, X10, X12 and X12 Pro and the Haibike Trekking 4, 5 and 7 come in XXL as a high frame and as a step-through.'],
-      ['Where do I find the maximum rider load?', 'With the manufacturer. We do not list it per model in the shop. Write to us before ordering if you need information.'],
+      ['Where do I find the maximum rider load?', 'With the manufacturer. Many product descriptions state the permitted total weight, but not all. Write to us before ordering if you need information.'],
       ['Can I return it if the frame does not fit?', 'Yes, you have a 14-day right of withdrawal. Returning a bulky bicycle costs a flat €79 within Germany.'],
     ],
     quote: true,

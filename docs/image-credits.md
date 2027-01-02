@@ -119,3 +119,11 @@
 - bosch-oder-yamaha-motor/hero: Unsplash 9c1YBlGVhLk by Tim Foster (https://unsplash.com/photos/a-man-riding-a-mountain-bike-through-a-forest-9c1YBlGVhLk) — Unsplash License
 - bosch-oder-yamaha-motor/inline-1: Unsplash 5ycLBsDqfBk by Gabriel H. (https://unsplash.com/photos/cyclist-rides-on-a-wet-rural-road-beside-green-fields-5ycLBsDqfBk) — Unsplash License
 - bosch-oder-yamaha-motor/inline-2: Unsplash vrFQA8uMvkE by Frederik Rosar (https://unsplash.com/photos/a-man-riding-a-bike-on-a-mountain-vrFQA8uMvkE) — Unsplash License
+
+## Guide images (2 Jan 2027)
+- e-bike-bis-150-kg-bestellen/hero: Unsplash m4ELI3MzGwI by Lucas Canino (https://unsplash.com/photos/a-person-riding-a-bike-down-a-cobblestone-street-m4ELI3MzGwI) — Unsplash License
+- e-bike-bis-150-kg-bestellen/inline-1: Unsplash J5QjxvyrU-o by T (https://unsplash.com/photos/person-riding-a-cargo-bike-with-a-dog-in-front-J5QjxvyrU-o) — Unsplash License
+- e-bike-bis-150-kg-bestellen/inline-2: Unsplash yzKVi7ypDn4 by Éole Wind (https://unsplash.com/photos/a-man-riding-a-bike-down-a-dirt-road-yzKVi7ypDn4) — Unsplash License
+- fully-oder-hardtail/hero: Unsplash VBZRvxJcIjk by Sunil Chandra Sharma (https://unsplash.com/photos/mountain-biker-rides-downhill-on-a-wooded-trail-VBZRvxJcIjk) — Unsplash License
+- fully-oder-hardtail/inline-1: Unsplash JvEdepEZtb0 by Julian Hochgesang (https://unsplash.com/photos/man-driving-bike-JvEdepEZtb0) — Unsplash License
+- fully-oder-hardtail/inline-2: Unsplash EH2g4nmRYLY by Carter Bilawchuk (https://unsplash.com/photos/mountain-bike-frame-with-coil-shock-EH2g4nmRYLY) — Unsplash License
